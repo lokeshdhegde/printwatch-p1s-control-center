@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 144" fill="none">
+  <title>Bambu Lab P1S enclosure illustration</title>
+  <defs>
+    <linearGradient id="p1s-front" x1="23" y1="15" x2="96" y2="132" gradientUnits="userSpaceOnUse"><stop stop-color="#41434c"/><stop offset=".45" stop-color="#22242c"/><stop offset="1" stop-color="#12141b"/></linearGradient>
+    <linearGradient id="p1s-side" x1="98" y1="21" x2="114" y2="121" gradientUnits="userSpaceOnUse"><stop stop-color="#282a34"/><stop offset="1" stop-color="#101219"/></linearGradient>
+    <linearGradient id="p1s-glass" x1="35" y1="43" x2="89" y2="117" gradientUnits="userSpaceOnUse"><stop stop-color="#1b1f27"/><stop offset=".55" stop-color="#101318"/><stop offset="1" stop-color="#080b10"/></linearGradient>
+    <linearGradient id="p1s-lid" x1="31" y1="8" x2="96" y2="28" gradientUnits="userSpaceOnUse"><stop stop-color="#5b5d67"/><stop offset="1" stop-color="#292c35"/></linearGradient>
+  </defs>
+  <path d="m22 20 72-9 18 10-72 10-18-11Z" fill="url(#p1s-lid)" stroke="#666875" stroke-width=".8"/>
+  <path d="m97 26 15-5v107l-15 8V26Z" fill="url(#p1s-side)" stroke="#41444f" stroke-width=".8"/>
+  <path d="m22 20 75 7v109l-75-8V20Z" fill="url(#p1s-front)" stroke="#60626e" stroke-width="1"/>
+  <path d="m29 40 60 5v78l-60-6V40Z" fill="url(#p1s-glass)" stroke="#5d606a" stroke-width=".8"/>
+  <path d="m32 47 54 5v5l-54-5v-5Z" fill="#565963"/>
+  <path d="m33 54 52 4v3l-52-4v-3Z" fill="#262a32"/>
+  <path d="m58 54 14 1v15l-14-2V54Z" fill="#92949c" stroke="#b2b3ba" stroke-width=".5"/>
+  <path d="m62 57 6 1v5l-6-1v-5Z" fill="#292c33"/>
+  <path d="m64 68 4 .4v4.5l-4-.5V68Z" fill="#c5c5ca"/>
+  <path d="m33 98 49 4v5l-49-4v-5Z" fill="#4a4e56"/>
+  <path d="m36 104 43 4v2l-43-4v-2Z" fill="#82858d"/>
+  <path d="M38 61v38m41-34v36" stroke="#4a4e56" stroke-width="2"/>
+  <path d="m31 42 9 .8 40 76-9-.8-40-76Z" fill="#b4b7ca" opacity=".025"/>
+  <path d="m83 80 3 .3v13l-3-.3V80Z" fill="#747681"/>
+  <path d="m29 27 22 2v8l-22-2v-8Z" fill="#10131a" stroke="#767984" stroke-width=".5"/>
+  <path d="m32 30 9 .8v3l-9-.8v-3Z" fill="#9dbaa7"/>
+  <circle cx="46" cy="32.5" r="1.1" fill="#b6b9c1"/>
+  <path d="m77 31 11 1" stroke="#979aa5" stroke-width="1" opacity=".65"/>
+  <path d="m28 125 17 1.5v5l-17-1.5v-5Zm49 5 14 1v5l-14-1v-5Z" fill="#090b10"/>
+  <path d="m22 20 75 7m0 0 15-6M97 27v109" stroke="#7b7d89" stroke-width=".6" opacity=".55"/>
+</svg>

@@ -1,0 +1,91 @@
+.gemini-layout{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:22px;align-items:start}
+.gemini-conversation{min-width:0;overflow:hidden;display:flex;flex-direction:column}
+.gemini-sidebar{display:grid;gap:20px;min-width:0}
+.gemini-sidebar .panel-body{padding:22px}
+.gemini-sidebar .field{margin-bottom:20px}
+.gemini-sidebar .inline-actions{flex-wrap:wrap;gap:12px}
+.gemini-controls-option{margin:22px 0}
+.gemini-messages{height:clamp(320px,52vh,720px);overflow-y:auto;overscroll-behavior:contain;padding:28px;display:flex;flex-direction:column;gap:22px;scrollbar-color:#535a53 transparent}
+.gemini-welcome{margin:auto;text-align:center;max-width:430px;padding:40px 0;color:var(--text-muted,#a5ada5)}
+.gemini-welcome h2{font-size:23px;color:#eeefed;font-weight:500;margin-bottom:15px}
+.gemini-welcome p{line-height:1.8}
+.gemini-message{max-width:95%;padding:18px 20px;border:1px solid #363a37;border-radius:15px;background:#1a1c1a;align-self:flex-start;min-width:0}
+.gemini-message.user{align-self:flex-end;background:#2b2e2c;border-color:#515752}
+.gemini-message-label{font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:#f9a48c;margin-bottom:10px}
+.gemini-message-text{white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.75;font-size:14px;color:#e2e4e1}
+.gemini-message small{display:block;color:#a8b0a9;font-size:11px;margin-top:10px}
+.gemini-action-card{margin-top:16px;padding:16px;border:1px solid #545c54;border-radius:10px;background:#202221;overflow:hidden}
+.gemini-action-card strong{text-transform:capitalize;font-size:13px;color:#dee0dc}
+.gemini-action-card pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:11px;line-height:1.7;color:#b0b6b0;max-height:160px;overflow:auto;margin:10px 0}
+.gemini-action-card p{font-size:12px;line-height:1.6;color:#bdc3bd;margin:8px 0}
+.gemini-action-card button{margin-top:8px}
+.gemini-evidence{line-height:1.6;opacity:.8}
+.gemini-action-status{margin:5px 0 8px!important;font-weight:600}
+.gemini-action-card details{margin-top:10px;font-size:11px;color:var(--text-muted,#a5aaa5)}
+.gemini-action-card summary{cursor:pointer}
+.gemini-action-card[data-status="failed"],.gemini-action-card[data-status="blocked"]{border-color:#9d65564d}
+.gemini-suggestions{padding:0 24px 15px;display:flex;gap:8px;flex-wrap:wrap}
+.gemini-suggestions button{border:1px solid #404541;border-radius:99px;padding:8px 12px;color:#bbc0bb;background:#1f211f;font-size:11px;cursor:pointer}
+.gemini-suggestions button:hover{background:#353936;color:#f0f2ef}
+.gemini-composer{border-top:1px solid #383c38;padding:20px 24px;background:#161716}
+.gemini-composer textarea{resize:vertical;width:100%;min-height:90px;max-height:240px;background:#202220;border:1px solid #505651;border-radius:12px;color:#eff0ee;padding:14px 16px;font:inherit;font-size:14px;line-height:1.6}
+.gemini-composer textarea:focus{outline:1px solid #f78767;border-color:#f78767}
+.gemini-composer-toolbar{display:flex;justify-content:space-between;align-items:center;gap:15px;margin:14px 0 4px}
+.gemini-composer-toolbar .check-row{margin:0;font-size:12px}
+.gemini-composer .field-help{font-size:10px;line-height:1.6;margin-bottom:0}
+.gemini-error{color:#f8b4ac;background:#351c24;border:1px solid #6c3441;border-radius:9px;margin:0 24px 16px;padding:12px;font-size:13px;overflow-wrap:anywhere}
+.gemini-live-context{white-space:pre-line;line-height:1.9;font-size:13px;color:#d8dbd5}
+@media(max-width:1150px){.gemini-layout{grid-template-columns:minmax(0,1fr)}.gemini-sidebar{grid-template-columns:repeat(2,minmax(0,1fr))}.gemini-messages{height:48vh;min-height:320px}}
+@media(max-width:600px){.gemini-sidebar{grid-template-columns:minmax(0,1fr)}.gemini-messages{padding:16px;gap:16px}.gemini-message{max-width:100%;padding:14px}.gemini-composer{padding:16px}.gemini-composer-toolbar{align-items:flex-start}.gemini-suggestions{padding:0 16px 12px}}
+
+.gemini-composer .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+
+/* One conversation is moved between its full page and this non-modal widget. */
+.gemini-chat-home{min-width:0}
+.gemini-chat-placeholder{min-height:340px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:22px;padding:32px;text-align:center}
+.gemini-chat-placeholder>svg{width:36px;height:36px;stroke:#f89072;stroke-width:1.5;fill:none}
+.gemini-chat-placeholder h2{font-size:19px;font-weight:500;color:#ccd0cc}
+.gemini-chat-launcher{position:fixed;right:max(22px,env(safe-area-inset-right));bottom:calc(66px + env(safe-area-inset-bottom,0px));z-index:121;display:grid;place-items:center;width:56px;height:56px;border:1px solid #f89376;border-radius:50%;color:#f9f9f9;background:linear-gradient(145deg,#f67551,#6b756b);box-shadow:0 8px 30px #0007,0 2px 10px #f675512b;cursor:pointer;transition:transform .18s,box-shadow .18s}
+.gemini-chat-launcher:hover{transform:translateY(-2px);box-shadow:0 10px 36px #0008,0 0 0 5px #f679561c}
+.gemini-chat-launcher[aria-expanded=true]{background:#2a2d2a;border-color:#667067;color:#dcdfda}
+.gemini-chat-launcher>svg{width:25px;height:25px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.gemini-chat-launcher:focus-visible,.gemini-widget-actions>button:focus-visible{outline:2px solid #faaf99;outline-offset:4px}
+.gemini-chat-unread{position:absolute;right:0;top:0;width:12px;height:12px;border:2px solid #1b1d1b;border-radius:50%;background:#e0e2dd}
+.gemini-chat-launcher.is-working{border-style:dashed}
+.gemini-widget{position:fixed;z-index:120;right:max(22px,env(safe-area-inset-right));bottom:calc(136px + env(safe-area-inset-bottom,0px));width:min(430px,calc(100vw - 32px));height:min(660px,calc(100dvh - 160px - env(safe-area-inset-bottom,0px)));display:flex;flex-direction:column;overflow:hidden;border:1px solid #586058;border-radius:20px;background:#161816;color:#eeefed;box-shadow:0 22px 80px #0009,0 4px 20px #0006;animation:gemini-widget-appear .2s ease-out;transform-origin:bottom right}
+.gemini-widget[hidden],.gemini-chat-placeholder[hidden],.gemini-chat-unread[hidden]{display:none}
+.gemini-widget-heading{flex-shrink:0;display:flex;align-items:center;gap:11px;min-height:74px;padding:15px 16px;background:linear-gradient(125deg,#303330,#1e201e);border-bottom:1px solid #474c48}
+.gemini-widget-avatar{display:grid;place-items:center;width:36px;height:36px;flex-shrink:0;border-radius:11px;background:#67706738;color:#faaf99;border:1px solid #7984794d}
+.gemini-widget-avatar svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.gemini-widget-name{min-width:0;flex:1}
+.gemini-widget-name h2{font-size:15px;line-height:1.3;font-weight:600;margin:0 0 4px;color:#f0f1ef}
+.gemini-widget-name>span{display:block;font-size:10px;line-height:1.5;color:#b7bdb7}
+.gemini-widget-actions{display:flex;align-items:center;gap:2px}
+.gemini-widget-actions>button{display:grid;place-items:center;width:30px;height:32px;padding:6px;cursor:pointer;border:0;background:transparent;border-radius:7px;color:#b7bdb7}
+.gemini-widget-actions>button:hover{background:#f89c8220;color:#f1f2f0}
+.gemini-widget-actions svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.gemini-widget-body{flex:1;min-height:0;display:flex;overflow:hidden}
+.gemini-widget .gemini-conversation{flex:1;height:100%;border:0;border-radius:0;background:transparent}
+.gemini-widget .gemini-conversation>.panel-heading{min-height:30px;padding:5px 17px 0;justify-content:flex-end;border:0;background:transparent}
+.gemini-widget .gemini-conversation>.panel-heading h2{display:none}
+.gemini-widget #gemini-clear{font-size:10px}
+.gemini-widget .gemini-messages{flex:1;min-height:0;height:auto;padding:17px;gap:16px}
+.gemini-widget .gemini-welcome{padding:16px 5px}
+.gemini-widget .gemini-welcome h2{font-size:20px;line-height:1.5}
+.gemini-widget .gemini-welcome p{font-size:12px;line-height:1.8}
+.gemini-widget .gemini-message{max-width:96%;padding:13px 14px;border-radius:13px}
+.gemini-widget .gemini-message-text{font-size:12px;line-height:1.7}
+.gemini-widget .gemini-message-label{font-size:9px;margin-bottom:6px}
+.gemini-widget .gemini-suggestions{flex-shrink:0;padding:0 15px 11px;gap:6px}
+.gemini-widget .gemini-suggestions button{font-size:10px;padding:6px 9px}
+.gemini-widget .gemini-composer{flex-shrink:0;padding:12px 15px}
+.gemini-widget .gemini-composer textarea{font-size:13px;min-height:64px;height:64px;max-height:120px;padding:11px 12px;resize:vertical}
+.gemini-widget .gemini-composer-toolbar{margin:9px 0 4px;gap:9px;align-items:center}
+.gemini-widget .gemini-composer-toolbar .check-row{font-size:10px;gap:7px}
+.gemini-widget #gemini-send{min-height:33px;padding:7px 13px;font-size:11px}
+.gemini-widget .gemini-composer .field-help{font-size:9px;line-height:1.55}
+.gemini-widget .gemini-error{flex-shrink:0;max-height:90px;overflow:auto;margin:0 15px 10px;font-size:11px}
+@keyframes gemini-widget-appear{from{opacity:0;transform:translateY(10px) scale(.98)}to{opacity:1;transform:translateY(0) scale(1)}}
+@media(max-width:600px){.gemini-widget{right:12px;left:12px;width:auto;bottom:calc(130px + env(safe-area-inset-bottom,0px));height:min(660px,calc(100dvh - 150px - env(safe-area-inset-bottom,0px)));border-radius:18px}.gemini-chat-launcher{right:16px;bottom:calc(64px + env(safe-area-inset-bottom,0px))}.gemini-widget .gemini-composer textarea{font-size:16px}}
+@media(max-height:620px){.gemini-widget{bottom:12px;height:calc(100dvh - 24px);z-index:122}.gemini-widget-heading{min-height:58px;padding:10px 15px}.gemini-widget .gemini-suggestions{display:none}}
+@media(prefers-reduced-motion:reduce){.gemini-widget{animation:none}.gemini-chat-launcher{transition:none}}

@@ -1,0 +1,18 @@
+[Unit]
+Description=Printwatch local print failure monitor
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+# Replace these paths and the user with your actual Pi account/project path.
+User=pi
+WorkingDirectory=/home/pi/p1s
+ExecStart=/home/pi/p1s/.venv/bin/python -m uvicorn app.main:app --host 127.0.0.1 --port 8765 --no-access-log
+Environment=PYTHONUNBUFFERED=1
+Restart=on-failure
+RestartSec=5
+UMask=0077
+
+[Install]
+WantedBy=multi-user.target

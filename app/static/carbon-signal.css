@@ -1,0 +1,600 @@
+/* Carbon Signal palette and shared Studio workspace. Liquid Glass layers its surfaces over this layout. */
+[data-theme=signal]{
+ color-scheme:dark;--pw-bg:#0b0b0b;--pw-sidebar-bg:#101010;--pw-surface-0:#0e0e0e;
+ --pw-surface-1:#131313;--pw-surface-2:#191919;--pw-surface-3:#232323;--pw-surface-4:#2c2c2c;
+ --pw-border:#363636;--pw-border-strong:#595959;--pw-text:#f1f0eb;--pw-secondary:#cecec9;
+ --pw-muted:#aaa9a4;--pw-dim:#92918b;--pw-accent:#f39a35;--pw-accent-soft:#352719;
+ --pw-accent-bright:#ffbd70;--pw-on-accent:#1b140c;--pw-sidebar:188px;--radius:7px;
+}
+/* Wrappers are transparent to the older Console workspace. */
+.dc-left-column,.dc-right-column{display:contents}
+:is([data-theme=signal],[data-theme=glass]) body{background:var(--pw-bg)}
+:is([data-theme=signal],[data-theme=glass]) .sidebar{padding:22px 12px 14px!important;border-color:#2c2c2c}
+:is([data-theme=signal],[data-theme=glass]) .sidebar .brand{margin-bottom:22px;gap:8px;padding:0 5px}
+:is([data-theme=signal],[data-theme=glass]) .sidebar .brand>img{width:25px;filter:grayscale(1) brightness(1.8)}
+:is([data-theme=signal],[data-theme=glass]) .sidebar .brand strong{font-size:21px;letter-spacing:-.8px}
+:is([data-theme=signal],[data-theme=glass]) .sidebar .brand small{font-size:9px;letter-spacing:.6px}
+:is([data-theme=signal],[data-theme=glass]) .sidebar .printer-selector{border-radius:5px;background:#191919;padding:11px 9px;margin-bottom:16px;border-color:#383838}
+:is([data-theme=signal],[data-theme=glass]) .sidebar .printer-selector strong{font-size:11px}
+:is([data-theme=signal],[data-theme=glass]) .sidebar .printer-selector small{font-size:10px}
+:is([data-theme=signal],[data-theme=glass]) .sidebar .printer-selector>img{width:25px;height:34px}
+:is([data-theme=signal],[data-theme=glass]) .sidebar .nav-link{font-size:12px;min-height:38px;border-radius:5px;padding:9px 10px;gap:9px;color:#bdbcb7;transition:background .16s ease,color .16s ease}
+:is([data-theme=signal],[data-theme=glass]) .sidebar .nav-link>svg{width:16px;height:16px}
+:is([data-theme=signal],[data-theme=glass]) .sidebar .nav-link:hover{background:#242424;color:#f5f3ed}
+:is([data-theme=signal],[data-theme=glass]) .sidebar .nav-link.active{background:#3a2918;border-color:#684522;color:#ffe6c5}
+:is([data-theme=signal],[data-theme=glass]) .sidebar .nav-link.active:before{content:'';position:absolute;left:-1px;top:10px;bottom:10px;width:2px;border-radius:2px;background:var(--pw-accent)}
+:is([data-theme=signal],[data-theme=glass]) .sidebar .navigation-label{font-size:9px!important;letter-spacing:.7px!important}
+:is([data-theme=signal],[data-theme=glass]) .sidebar .navigation-label:not(.printer-nav-label){margin:17px 10px 9px;padding-top:14px}
+:is([data-theme=signal],[data-theme=glass]) .sidebar-bottom{padding-top:12px}
+:is([data-theme=signal],[data-theme=glass]) .sidebar-printer-card>img{width:30px;height:40px}
+:is([data-theme=signal],[data-theme=glass]) .sidebar-printer-card strong{font-size:12px}
+:is([data-theme=signal],[data-theme=glass]) .sidebar-printer-card>div>span,:is([data-theme=signal],[data-theme=glass]) .sidebar-printer-card small{font-size:10px}
+:is([data-theme=signal],[data-theme=glass]) .sidebar-private{font-size:9px;line-height:1.7}
+:is([data-theme=signal],[data-theme=glass]) .topbar{height:62px;padding:0 22px;background:#131313;border-color:#323232;gap:14px}
+:is([data-theme=signal],[data-theme=glass]) .controller-printer-heading strong{font-size:15px;font-weight:600;letter-spacing:-.3px}
+:is([data-theme=signal],[data-theme=glass]) .controller-printer-heading .breadcrumb{font-size:11px;color:#a4a39d;padding-left:13px}
+:is([data-theme=signal],[data-theme=glass]) .controller-connection-pills{gap:6px}
+:is([data-theme=signal],[data-theme=glass]) .connection-pill{font:10px var(--pw-body);padding:5px 8px;border-radius:4px}
+:is([data-theme=signal],[data-theme=glass]) .topbar-right{gap:8px}
+:is([data-theme=signal],[data-theme=glass]) .topbar-right .icon-button{width:31px;height:31px}
+:is([data-theme=signal],[data-theme=glass]) .topbar-right #clock{display:none}
+:is([data-theme=signal],[data-theme=glass]) .pw-quickfind{font-size:10px;background:#1c1c1c;border-color:#424242}
+:is([data-theme=signal],[data-theme=glass]) .dc-workflow{display:none}
+:is([data-theme=signal],[data-theme=glass]) main{padding:18px 22px 70px;max-width:1920px}
+:is([data-theme=signal],[data-theme=glass]) #view-monitor .dashboard-heading{margin-bottom:16px;gap:10px;align-items:center}
+:is([data-theme=signal],[data-theme=glass]) #view-monitor .dashboard-heading h1{font-size:21px;letter-spacing:-.6px;font-weight:550}
+:is([data-theme=signal],[data-theme=glass]) #view-monitor .dashboard-heading .heading-dot,:is([data-theme=signal],[data-theme=glass]) #view-monitor .dashboard-heading .eyebrow{display:none}
+:is([data-theme=signal],[data-theme=glass]) #view-monitor .dashboard-customize{display:inline-flex}
+:is([data-theme=signal],[data-theme=glass]) #dashboard-health-slot .health-row{gap:13px;max-width:none;margin:0;padding:0}
+:is([data-theme=signal],[data-theme=glass]) #dashboard-health-slot .health{font-size:10px}
+:is([data-theme=signal],[data-theme=glass]) #dashboard-health-slot .health-note{display:none}
+:is([data-theme=signal],[data-theme=glass]) #view-monitor #dashboard-monitor-slot .button,:is([data-theme=signal],[data-theme=glass]) #view-monitor .dashboard-customize,:is([data-theme=signal],[data-theme=glass]) #view-monitor .pw-new-print{font-size:11px;min-height:33px;padding:7px 11px;border-radius:5px}
+:is([data-theme=signal],[data-theme=glass]) .signal-layout-choice{display:flex;align-items:center;gap:7px;font-size:11px;color:var(--pw-muted);margin:0}
+:is([data-theme=signal],[data-theme=glass]) #dashboard-workspace-mode{width:auto;min-width:95px;min-height:33px;font-size:11px;padding:6px 25px 6px 9px;border-radius:5px;background:#202020;border-color:#4d4d4d}
+:is([data-theme=signal],[data-theme=glass]) .button.primary{background:var(--pw-accent);color:var(--pw-on-accent);border-color:var(--pw-accent)}
+:is([data-theme=signal],[data-theme=glass]) .button.primary:hover{background:#ffb35f;border-color:#ffb35f}
+:is([data-theme=signal],[data-theme=glass]) .button:not(.primary):hover:enabled{background:#303030;border-color:#6a6a6a}
+:is([data-theme=signal],[data-theme=glass]) .panel,:is([data-theme=signal],[data-theme=glass]) #dashboard-grid>.dashboard-widget>.panel{border-radius:7px;background:#191919;box-shadow:none;border-color:#393939}
+:is([data-theme=signal],[data-theme=glass]) .panel-heading{border-color:#363636}
+:is([data-theme=signal],[data-theme=glass]) .page-heading h1{font-size:30px;font-weight:550}
+:is([data-theme=signal],[data-theme=glass]) .controller-statusbar{background:#111;border-color:#333;backdrop-filter:none}
+
+/* The viewfinder and current job share the first screen. */
+:is([data-theme=signal],[data-theme=glass]) .dc-workspace{
+  display:grid;
+  grid-template-columns:minmax(0,1.36fr) minmax(0,1fr);
+  grid-template-areas:"camera print" "camera controls" "ams ams" "strip strip";
+  grid-template-rows:auto 1fr auto auto;
+  align-items:start;
+  gap:14px;
+  margin-bottom:16px;
+}
+:is([data-theme=signal],[data-theme=glass]) .dc-left-column,:is([data-theme=signal],[data-theme=glass]) .dc-right-column{display:contents}
+:is([data-theme=signal],[data-theme=glass]) .dc-camera-home{grid-area:camera}
+:is([data-theme=signal],[data-theme=glass]) .dc-print-home{grid-area:print}
+:is([data-theme=signal],[data-theme=glass]) .dc-controls{grid-area:controls}
+:is([data-theme=signal],[data-theme=glass]) .dc-ams-panel{grid-area:ams}
+:is([data-theme=signal],[data-theme=glass]) .dc-workspace > *{min-width:0}
+body.dc-signal-studio:has(#view-monitor:not([hidden])) :is(#controller-connection,#controller-dev-status,#printer-health,#camera-health,.sidebar-printer-card,.controller-statusbar){
+  display:none;
+}
+body.dc-signal-studio:has(#view-monitor:not([hidden])) .topbar .breadcrumb{display:none}
+:is([data-theme=signal],[data-theme=glass]) #view-monitor .dashboard-heading:has(~ .dc-workspace[data-monitoring=true]:not([hidden])) #monitor-toggle,
+:is([data-theme=signal],[data-theme=glass]) #view-monitor .dashboard-heading:has(~ .dc-workspace[data-printing=true]:not([hidden])) .pw-new-print{
+  background:var(--pw-surface-3);
+  border-color:var(--pw-border-strong);
+  color:var(--pw-text);
+}
+:is([data-theme=signal],[data-theme=glass]) .dc-panel{border-color:#3c3c3c;background:#191919;border-radius:7px}
+:is([data-theme=signal],[data-theme=glass]) .dc-panel-head{min-height:45px;padding:0 15px;background:#1d1d1d;border-color:#393939;gap:10px;flex-shrink:0;flex-wrap:wrap}
+:is([data-theme=signal],[data-theme=glass]) .dc-panel-head h2{font-size:13px;font-weight:550;letter-spacing:-.2px;color:#edede7}
+:is([data-theme=signal],[data-theme=glass]) .dc-panel-head>a{font-size:11px;color:#bab9b3}
+:is([data-theme=signal],[data-theme=glass]) .dc-status{font:10px var(--pw-body);color:#aaa9a3;white-space:normal;text-align:right;max-width:145px;line-height:1.4}
+:is([data-theme=signal],[data-theme=glass]) .dc-camera-home>.dashboard-widget{height:auto;min-height:0}
+:is([data-theme=signal],[data-theme=glass]) .dc-camera-home .controller-camera-panel{
+  height:auto!important;
+  min-height:0;
+  border-color:#3e3932;
+  border-radius:10px;
+  background:#0b0b0b;
+  box-shadow:0 12px 30px #0005;
+}
+:is([data-theme=signal],[data-theme=glass]) .dc-camera-home .panel-heading{
+  min-height:40px;
+  padding:0 14px;
+  background:linear-gradient(110deg,#221e18,#181818 61%);
+  border-color:#39342d;
+  position:relative;
+  pointer-events:auto;
+  flex-shrink:0;
+}
+:is([data-theme=signal],[data-theme=glass]) .dc-camera-home .panel-heading h2{font:550 14px var(--pw-heading)}
+:is([data-theme=signal],[data-theme=glass]) .dc-camera-home .panel-heading .badge{font-size:10px;padding:4px 6px}
+:is([data-theme=signal],[data-theme=glass]) .dc-workspace[data-live-frame=true] .dc-camera-home .panel-heading .badge{display:none}
+:is([data-theme=signal],[data-theme=glass]) .dc-camera-home .camera-resolution{font-size:11px;margin-left:auto}
+:is([data-theme=signal],[data-theme=glass]) .dc-camera-home .camera-stage:not(:fullscreen,.camera-expanded){
+  width:100%;
+  height:auto;
+  min-height:0;
+  max-height:min(68vh,650px);
+  flex:none;
+  aspect-ratio:var(--dc-feed-ratio,16 / 9);
+  overflow:hidden;
+  background:#080808;
+}
+:is([data-theme=signal],[data-theme=glass]) .dc-camera-home .camera-stage #live-image{
+  position:absolute;
+  inset:0;
+  width:100%;
+  height:100%;
+  max-height:none;
+  object-fit:contain;
+}
+:is([data-theme=signal],[data-theme=glass]) .dc-camera-home .feed-footer{
+  min-height:32px;
+  padding:7px 13px;
+  background:#151515;
+  border-color:#363636;
+  font-size:11px;
+}
+:is([data-theme=signal],[data-theme=glass]) .dc-camera-home .feed-footer a{font-size:inherit}
+:is([data-theme=signal],[data-theme=glass]) .dc-camera-home .camera-tool{width:34px;height:34px;border:1px solid #67645f;background:#151412e8;border-radius:5px}
+:is([data-theme=signal],[data-theme=glass]) .dc-camera-home .camera-stage .feed-overlay{inset:auto 10px 10px 10px;justify-content:space-between}
+:is([data-theme=signal],[data-theme=glass]) .dc-camera-home .feed-overlay .live-indicator,
+:is([data-theme=signal],[data-theme=glass]) .dc-camera-home #frame-age{border-color:#67645f;background:#151412e8;font:10px var(--pw-mono);padding:6px 8px}
+:is([data-theme=signal],[data-theme=glass]) .dc-camera-home .live-indicator{color:var(--pw-secondary)}
+:is([data-theme=signal],[data-theme=glass]) .dc-workspace[data-live-frame=true] .live-indicator{color:#ffca8a}
+:is([data-theme=signal],[data-theme=glass]) .dc-camera-home .feed-empty{position:absolute;inset:0;padding:10px 48px 10px 15px;overflow:auto}
+:is([data-theme=signal],[data-theme=glass]) .dc-camera-home .printer-sketch{height:clamp(26px,6vw,82px);width:auto;flex-shrink:0}
+:is([data-theme=signal],[data-theme=glass]) .dc-camera-home .feed-empty h3{font-size:20px}
+:is([data-theme=signal],[data-theme=glass]) .dc-camera-home .feed-empty p{font-size:12px}
+
+/* Read the job state and act without scrolling past the feed. */
+:is([data-theme=signal],[data-theme=glass]) .dc-print-home>.dashboard-widget{height:auto;min-height:0}
+:is([data-theme=signal],[data-theme=glass]) .dc-print-home .active-print-card{
+  height:auto!important;
+  min-height:0!important;
+  grid-template-columns:clamp(78px,8vw,120px) minmax(0,1fr);
+  border-color:#49423a;
+  border-radius:10px;
+  background:linear-gradient(125deg,#211d17,#191919 66%);
+  align-items:stretch;
+}
+:is([data-theme=signal],[data-theme=glass]) .dc-print-home .active-print-content{padding:14px;overflow:visible;gap:8px}
+:is([data-theme=signal],[data-theme=glass]) .dc-print-home .active-print-heading{margin:0;gap:8px;align-items:flex-start}
+:is([data-theme=signal],[data-theme=glass]) .dc-print-home .active-print-heading .eyebrow{font:11px var(--pw-body);letter-spacing:.04em;color:#bcb8b0}
+:is([data-theme=signal],[data-theme=glass]) .dc-print-home .active-print-heading h2{font:600 clamp(17px,1.5vw,23px)/1.25 var(--pw-heading);letter-spacing:-.035em;margin:4px 0 0}
+:is([data-theme=signal],[data-theme=glass]) .dc-print-home .active-print-heading>.badge{font-size:10px;padding:4px 6px;max-width:100px;overflow:hidden;text-overflow:ellipsis}
+:is([data-theme=signal],[data-theme=glass]) .dc-print-home .print-meta-chips{gap:5px 10px;margin:0}
+:is([data-theme=signal],[data-theme=glass]) .dc-print-home .print-meta-chips>span{font:11px var(--pw-body)}
+:is([data-theme=signal],[data-theme=glass]) .dc-print-home .print-meta-chips>.dc-metadata-unavailable,
+:is([data-theme=signal],[data-theme=glass]) .dc-print-home .print-meta-chips:not(:has(> :not(.dc-metadata-unavailable))){display:none}
+:is([data-theme=signal],[data-theme=glass]) .dc-print-home .progress-number{margin:0;padding:0;align-items:baseline;gap:8px}
+:is([data-theme=signal],[data-theme=glass]) .dc-print-home .progress-number>strong{font:600 clamp(32px,3vw,46px)/1 var(--pw-heading);letter-spacing:-.05em;color:var(--pw-accent);font-variant-numeric:tabular-nums}
+:is([data-theme=signal],[data-theme=glass]) .dc-print-home .progress-number>span{font:500 13px/1.4 var(--pw-body);max-width:140px;color:#e3ded5}
+:is([data-theme=signal],[data-theme=glass]) .dc-print-home .progress-track{height:5px;background:#3d3730}
+:is([data-theme=signal],[data-theme=glass]) .dc-print-home #job-progress{background:linear-gradient(90deg,#b97436,var(--pw-accent));border-radius:5px;transition:width .65s cubic-bezier(.22,.61,.36,1)}
+:is([data-theme=signal],[data-theme=glass]) .dc-print-home .print-layer-row{margin:0;font:11px/1.5 var(--pw-body);gap:8px;color:#bfbbb2}
+:is([data-theme=signal],[data-theme=glass]) .dc-workspace[data-fresh=true] .dc-print-home #job-subtitle{display:none}
+:is([data-theme=signal],[data-theme=glass]) .dc-print-home #printer-control-note{font-size:11px;margin:0}
+:is([data-theme=signal],[data-theme=glass]) .dc-print-home .job-controls{margin:2px 0 0;gap:6px;flex-wrap:wrap}
+:is([data-theme=signal],[data-theme=glass]) .dc-print-home .job-controls>.button{font-size:12px;min-height:36px;padding:7px 9px;gap:5px;border-radius:5px}
+:is([data-theme=signal],[data-theme=glass]) .dc-print-home #pause-button{background:#292621;border-color:#7a6d5d;color:#f4ede3}
+:is([data-theme=signal],[data-theme=glass]) .dc-print-home #resume-button{background:#4b341b;border-color:#b17735;color:#ffe3bb}
+:is([data-theme=signal],[data-theme=glass]) .dc-print-home #cancel-button{background:#36231f!important;border-color:#865244!important;color:#ffcec0!important}
+:is([data-theme=signal],[data-theme=glass]) .dc-print-home #cancel-button:hover:enabled{background:#512922!important}
+:is([data-theme=signal],[data-theme=glass]) .dc-workspace[data-printing=true] .dc-print-home #resume-button:disabled,
+:is([data-theme=signal],[data-theme=glass]) .dc-workspace[data-paused=true] .dc-print-home #pause-button:disabled{display:none}
+:is([data-theme=signal],[data-theme=glass]) .dc-print-home .job-controls>.print-more{display:inline-flex;flex:0 0 34px;max-width:34px;padding:6px}
+:is([data-theme=signal],[data-theme=glass]) .dc-print-home .print-preview,:is([data-theme=signal],[data-theme=glass]) .dc-print-home .print-preview.has-model-viewer{height:100%;padding:9px 7px;background:#171613;border-color:#3c352e}
+:is([data-theme=signal],[data-theme=glass]) .dc-print-home .preview-source-label{font:10px/1.4 var(--pw-body);min-height:18px;max-height:28px}
+:is([data-theme=signal],[data-theme=glass]) .dc-print-home .preview-tile-caption{display:block;font:10px/1.4 var(--pw-body);max-height:30px;margin-top:5px;overflow:auto}
+:is([data-theme=signal],[data-theme=glass]) .dc-print-home .print-preview:has(#model-preview-thumbnail[src^="/api/print-preview/"]:not([hidden])) :is(.preview-source-label,.preview-tile-caption){display:none}
+:is([data-theme=signal],[data-theme=glass]) .dc-print-home .model-preview-actions{margin:5px 0 0;padding-top:5px;gap:4px;flex-wrap:nowrap}
+:is([data-theme=signal],[data-theme=glass]) .dc-print-home .model-preview-actions>button{font-size:10px;padding:4px 6px;min-height:26px}
+:is([data-theme=signal],[data-theme=glass]) .dc-print-home .preview-empty{font-size:10px;gap:5px;padding:4px}
+:is([data-theme=signal],[data-theme=glass]) .dc-print-home .preview-empty strong{font-size:11px}
+:is([data-theme=signal],[data-theme=glass]) .dc-print-home #model-preview-home{min-height:80px}
+
+/* Thermal and live controls stay visible while motion is locked. */
+:is([data-theme=signal],[data-theme=glass]) .dc-machine-controls{display:block;min-height:0}
+:is([data-theme=signal],[data-theme=glass]) .dc-thermal-rail{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);padding:0 5px;border:0}
+:is([data-theme=signal],[data-theme=glass]) .dc-rail-bottom{display:contents}
+:is([data-theme=signal],[data-theme=glass]) .dc-thermal-rail>button,:is([data-theme=signal],[data-theme=glass]) .dc-chamber,
+:is([data-theme=signal],[data-theme=glass]) .dc-rail-bottom>button,:is([data-theme=signal],[data-theme=glass]) .dc-thermal-rail .dc-fan-button{
+  display:flex;
+  flex-direction:column;
+  justify-content:flex-start;
+  align-items:center;
+  gap:4px;
+  min-height:73px;
+  padding:9px 2px;
+  border:0;
+  border-radius:0;
+  text-align:center;
+  color:#d4d0c8;
+  font:11px var(--pw-body);
+}
+:is([data-theme=signal],[data-theme=glass]) .dc-thermal-rail :is(button,.dc-chamber) + :is(button,.dc-chamber),
+:is([data-theme=signal],[data-theme=glass]) .dc-thermal-rail .dc-rail-bottom>button{border-left:1px solid #373532}
+:is([data-theme=signal],[data-theme=glass]) .dc-thermal-rail button:hover:enabled{background:#26231f;color:var(--pw-accent-bright)}
+:is([data-theme=signal],[data-theme=glass]) .dc-thermal-rail>button>svg,:is([data-theme=signal],[data-theme=glass]) .dc-chamber>svg,
+:is([data-theme=signal],[data-theme=glass]) .dc-rail-bottom>button>svg{height:15px;width:15px;color:#bcb6aa}
+:is([data-theme=signal],[data-theme=glass]) .dc-thermal-rail :is(small,em){font:10px/1.1 var(--pw-body);margin:2px 0;color:#bcb6ad}
+:is([data-theme=signal],[data-theme=glass]) .dc-thermal-rail strong{font:600 16px/1.15 var(--pw-heading);font-variant-numeric:tabular-nums}
+:is([data-theme=signal],[data-theme=glass]) .dc-thermal-rail .dc-fan-button{justify-content:flex-start;gap:4px}
+:is([data-theme=signal],[data-theme=glass]) .dc-fan-button small{font-size:11px;margin-top:5px}
+:is([data-theme=signal],[data-theme=glass]) .dc-workspace:not([data-chamber-sensor=true]) .dc-chamber{display:none}
+:is([data-theme=signal],[data-theme=glass]) .dc-motion-toggle:not([hidden]){
+  display:flex;
+  align-items:center;
+  gap:7px;
+  width:100%;
+  min-height:37px;
+  border:0;
+  border-top:1px solid #393532;
+  padding:8px 13px;
+  background:#1d1c1a;
+  color:var(--pw-text);
+  font:12px var(--pw-body);
+  text-align:left;
+  cursor:pointer;
+}
+:is([data-theme=signal],[data-theme=glass]) .dc-motion-toggle:hover{background:#29251f}
+:is([data-theme=signal],[data-theme=glass]) .dc-motion-toggle svg{width:15px;height:15px;fill:none;stroke:currentColor}
+:is([data-theme=signal],[data-theme=glass]) .dc-motion-chevron{margin-left:auto;transition:transform .2s ease}
+:is([data-theme=signal],[data-theme=glass]) .dc-motion-toggle[aria-expanded=true] .dc-motion-chevron{transform:rotate(90deg)}
+:is([data-theme=signal],[data-theme=glass]) .dc-axis-deck{display:none}
+:is([data-theme=signal],[data-theme=glass]) .dc-motion-toggle[aria-expanded=true]:not([hidden]) + .dc-axis-deck{
+  display:grid;
+  grid-template-columns:minmax(0,1fr) 74px;
+  border-top:1px solid #393532;
+}
+:is([data-theme=signal],[data-theme=glass]) .dc-motion{padding:14px 11px;justify-content:center}
+:is([data-theme=signal],[data-theme=glass]) .dc-axis-label{font:10px var(--pw-body);gap:7px;flex-wrap:wrap;justify-content:space-between}
+:is([data-theme=signal],[data-theme=glass]) .dc-axis-label label{font-size:10px}
+:is([data-theme=signal],[data-theme=glass]) .dc-axis-label select{width:64px;font-size:11px!important;min-height:28px;background:#242424!important;border-color:#525252;color:#deddd7}
+:is([data-theme=signal],[data-theme=glass]) .dc-jog-disc{width:min(224px,100%);margin:12px 0 15px;background:#202020;box-shadow:inset 0 0 0 1px #515151}
+:is([data-theme=signal],[data-theme=glass]) .dc-jog-disc:before,:is([data-theme=signal],[data-theme=glass]) .dc-jog-disc:after{width:5px;left:calc(50% - 2.5px);background:#181818}
+:is([data-theme=signal],[data-theme=glass]) .dc-jog{background:#343434;color:#d9d8d2}
+:is([data-theme=signal],[data-theme=glass]) .dc-jog:disabled{background:#2e2e2e;color:#99988f}
+:is([data-theme=signal],[data-theme=glass]) .dc-jog:hover:enabled{background:#4a4a4a;color:#fbb15c}
+:is([data-theme=signal],[data-theme=glass]) .dc-jog>span{font:500 12px var(--pw-body)}
+:is([data-theme=signal],[data-theme=glass]) .dc-jog>svg{color:#a5a49d}
+:is([data-theme=signal],[data-theme=glass]) .dc-disc-guide{border-color:#515151}
+:is([data-theme=signal],[data-theme=glass]) .dc-home{background:#2a2a2a;border-color:#676767;color:var(--pw-accent);box-shadow:0 0 0 5px #1d1d1d;gap:2px}
+:is([data-theme=signal],[data-theme=glass]) .dc-home:disabled{color:#99988f;border-color:#535353}
+:is([data-theme=signal],[data-theme=glass]) .dc-home svg{width:22px;height:22px}
+:is([data-theme=signal],[data-theme=glass]) .dc-home span{font:9px var(--pw-body);letter-spacing:0}
+:is([data-theme=signal],[data-theme=glass]) .dc-bed-controls{gap:4px;flex-wrap:wrap}
+:is([data-theme=signal],[data-theme=glass]) .dc-bed-controls>button{min-width:31px;min-height:31px;font:11px var(--pw-body);padding:6px;background:#2f2f2f;border-color:#575757;color:#d3d2cb}
+:is([data-theme=signal],[data-theme=glass]) .dc-bed-controls>button:hover:enabled{border-color:#ba8443;color:#ffc077}
+:is([data-theme=signal],[data-theme=glass]) .dc-bed-controls>span{font-size:10px;margin-right:2px}
+:is([data-theme=signal],[data-theme=glass]) .dc-bed-controls>small{font-size:10px}
+:is([data-theme=signal],[data-theme=glass]) .dc-extruder-controls{padding:16px 10px 13px;border-color:#373737;gap:10px}
+:is([data-theme=signal],[data-theme=glass]) .dc-section-label{font:10px var(--pw-body);color:#bab9b2;letter-spacing:0}
+:is([data-theme=signal],[data-theme=glass]) .dc-extruder-controls>button{width:41px;min-height:39px;background:#303030;border-color:#595959;color:#d9d8d1;font:11px var(--pw-body)}
+:is([data-theme=signal],[data-theme=glass]) .dc-extruder-controls>button svg{width:13px;height:13px}
+:is([data-theme=signal],[data-theme=glass]) .dc-extruder-controls>small{font-size:10px}
+:is([data-theme=signal],[data-theme=glass]) .dc-extruder-drawing{min-height:92px;width:44px;max-height:130px;margin:auto 0}
+:is([data-theme=signal],[data-theme=glass]) .dc-toolhead{left:4px;width:35px;height:38px;background:#b8b8b3;box-shadow:inset 0 0 0 4px #979791;border-color:#7f7f79}
+:is([data-theme=signal],[data-theme=glass]) .dc-toolhead>i{left:12px;top:13px;background:#d19e56}
+:is([data-theme=signal],[data-theme=glass]) .dc-toolhead>b{left:11px}
+:is([data-theme=signal],[data-theme=glass]) .dc-feed-line{bottom:34px;background:repeating-linear-gradient(to bottom,#85857f 0 5px,#393934 5px 10px)}
+:is([data-theme=signal],[data-theme=glass]) .dc-control-foot{min-height:35px;padding:8px 13px;background:#202020;border-color:#404040;font-size:10px;color:#b8b7af;flex-shrink:0}
+:is([data-theme=signal],[data-theme=glass]) .dc-control-foot>i{background:#a6a59c}
+:is([data-theme=signal],[data-theme=glass]) .dc-controls:has(.dc-motion-toggle[aria-expanded=false]:not([hidden])) .dc-control-foot,
+:is([data-theme=signal],[data-theme=glass]) .dc-workspace[data-controls-ready=true]:is([data-printing=true],[data-paused=true]) .dc-control-foot{display:none}
+
+/* Real filament information with a quiet reel illustration and reported motion. */
+:is([data-theme=signal],[data-theme=glass]) .dc-ams-panel .dc-panel-head select{font-size:11px;min-height:29px;max-width:120px}
+:is([data-theme=signal],[data-theme=glass]) .dc-material-meta{padding:10px 14px 9px;font:10px/1.5 var(--pw-body);color:#b9b8b1;gap:9px;flex-wrap:wrap}
+:is([data-theme=signal],[data-theme=glass]) .dc-ams-diagram{padding:0 15px;overflow:visible;flex:1;min-height:0}
+:is([data-theme=signal],[data-theme=glass]) .dc-cartridges{gap:8px}
+:is([data-theme=signal],[data-theme=glass]) .dc-cartridge,:is([data-theme=signal],[data-theme=glass]) .dc-external{padding:7px 5px;background:#242424;border:1px solid #4a4a4a;border-radius:5px;gap:0;transition:border-color .18s ease,background .18s ease;min-height:139px}
+:is([data-theme=signal],[data-theme=glass]) .dc-cartridge:hover:enabled{background:#2e2e2e;border-color:#85857e}
+:is([data-theme=signal],[data-theme=glass]) .dc-cartridge[data-active=true]{border-color:#db963e;background:#322a1e}
+:is([data-theme=signal],[data-theme=glass]) .dc-cartridge[aria-pressed=true]{outline:1px solid #f3b15c;outline-offset:2px}
+:is([data-theme=signal],[data-theme=glass]) .dc-cartridge-top{font:11px var(--pw-body);min-height:22px;color:#dbdad2;gap:4px}
+:is([data-theme=signal],[data-theme=glass]) .dc-cartridge-top i{font:9px var(--pw-body);color:#ffca8a;background:none;border:0;padding:0;letter-spacing:0}
+:is([data-theme=signal],[data-theme=glass]) .dc-cartridge-body{width:100%;height:74px;max-width:85px;background:none;border:0;outline:none!important;box-shadow:none;border-radius:0;overflow:visible;justify-content:flex-end;color:#eeede5}
+:is([data-theme=signal],[data-theme=glass]) .dc-cartridge-body:before,:is([data-theme=signal],[data-theme=glass]) .dc-material-fill,:is([data-theme=signal],[data-theme=glass]) .dc-spool-core{display:none}
+:is([data-theme=signal],[data-theme=glass]) .dc-cartridge-body>b{font:550 12px/1.1 var(--pw-body);text-shadow:none;padding:0;max-width:100%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+:is([data-theme=signal],[data-theme=glass]) .dc-reel{display:block;position:absolute;top:4px;left:17%;right:17%;height:43px;border-radius:7px;background:repeating-linear-gradient(90deg,#0003 0 1px,transparent 1px 3px),linear-gradient(0deg,#0006,transparent 45%,#fff3),var(--dc-filament);box-shadow:inset 0 0 0 1px #0005}
+:is([data-theme=signal],[data-theme=glass]) .dc-reel:before,:is([data-theme=signal],[data-theme=glass]) .dc-reel:after{content:'';position:absolute;top:-3px;bottom:-3px;width:6px;border:1px solid #91918a;border-radius:50%;background:linear-gradient(90deg,#40403b,#afafa8,#52524c);left:-3px;box-shadow:1px 0 3px #0008}
+:is([data-theme=signal],[data-theme=glass]) .dc-reel:after{left:auto;right:-3px;background:linear-gradient(90deg,#afafa8,#51514b)}
+:is([data-theme=signal],[data-theme=glass]) .dc-cartridge[data-motion=loading] .dc-reel,:is([data-theme=signal],[data-theme=glass]) .dc-cartridge[data-motion=feeding] .dc-reel{animation:dc-reel-feed .85s linear infinite}
+:is([data-theme=signal],[data-theme=glass]) .dc-cartridge[data-motion=unloading] .dc-reel{animation:dc-reel-feed .85s linear infinite reverse}
+:is([data-theme=signal],[data-theme=glass]) .dc-cartridge[data-empty=true] .dc-reel{opacity:.18;filter:grayscale(1);background:#61615a}
+:is([data-theme=signal],[data-theme=glass]) .dc-cartridge[data-empty=true] .dc-cartridge-body{background:none;border:0;color:#99998f}
+:is([data-theme=signal],[data-theme=glass]) .dc-cartridge-weight{margin-top:6px;font:11px var(--pw-body);color:#deddd5}
+:is([data-theme=signal],[data-theme=glass]) .dc-cartridge[aria-pressed=true] .dc-cartridge-weight{text-decoration:none}
+:is([data-theme=signal],[data-theme=glass]) .dc-cartridge-name{font:10px/1.4 var(--pw-body);margin-top:5px;color:#aeada5;min-height:14px;max-width:100%}
+:is([data-theme=signal],[data-theme=glass]) .dc-external{margin:0;min-height:139px}
+:is([data-theme=signal],[data-theme=glass]) .dc-external .dc-cartridge-body{margin:0;height:74px;background:none;border:0;max-width:85px;color:#d3d2ca}
+:is([data-theme=signal],[data-theme=glass]) .dc-external .dc-cartridge-name{margin-top:6px}
+:is([data-theme=signal],[data-theme=glass]) .dc-external[data-active=true]{border-color:#db963e}
+:is([data-theme=signal],[data-theme=glass]) .dc-filament-paths{height:43px;margin:0}
+:is([data-theme=signal],[data-theme=glass]) .dc-filament-paths path{opacity:.65;stroke-width:2}
+:is([data-theme=signal],[data-theme=glass]) .dc-filament-paths path[data-motion=loading],:is([data-theme=signal],[data-theme=glass]) .dc-filament-paths path[data-motion=unloading],:is([data-theme=signal],[data-theme=glass]) .dc-filament-paths path[data-motion=feeding]{opacity:1;stroke-width:3}
+:is([data-theme=signal],[data-theme=glass]) .dc-diagram-foot{font:10px var(--pw-body);margin-bottom:9px;color:#c2c1b8;letter-spacing:0;gap:6px}
+:is([data-theme=signal],[data-theme=glass]) .dc-diagram-foot small{font:10px var(--pw-body);color:#afaea5}
+:is([data-theme=signal],[data-theme=glass]) .dc-material-actions{background:#202020;border-color:#454545;padding:9px 12px;gap:7px;flex-wrap:wrap;min-height:47px;flex-shrink:0}
+:is([data-theme=signal],[data-theme=glass]) .dc-material-actions label{font-size:11px;color:#c8c7be;gap:6px}
+:is([data-theme=signal],[data-theme=glass]) .dc-material-actions select{width:72px;font-size:11px!important;min-height:31px;padding:6px 7px!important;background:#303030!important;border-color:#63635b;color:#deddd4}
+:is([data-theme=signal],[data-theme=glass]) .dc-material-actions>span{order:-1;flex:1 0 100%;font:10px/1.4 var(--pw-body);white-space:normal;overflow:visible;min-width:0;color:#aaa99f}
+:is([data-theme=signal],[data-theme=glass]) .dc-material-actions>.button{min-height:31px;padding:6px 10px;font-size:11px;background:#303030;border-color:#65655d;color:#e2e1d8}
+:is([data-theme=signal],[data-theme=glass]) .dc-material-actions>#dc-load{background:#50391d;border-color:#aa7836;color:#ffe0b0}
+:is([data-theme=signal],[data-theme=glass]) .dc-material-actions>#dc-filament-settings{margin-right:auto}
+:is([data-theme=signal],[data-theme=glass]) .dc-protection-strip{grid-area:strip;background:#171717;border-color:#3b3b3b;border-radius:5px;min-height:41px;padding:10px 14px;gap:19px;font-size:11px}
+:is([data-theme=signal],[data-theme=glass]) .dc-protection-strip>a,:is([data-theme=signal],[data-theme=glass]) .dc-protection-strip>button{font:11px var(--pw-body);color:#c3c2b9}
+:is([data-theme=signal],[data-theme=glass]) .dc-protection-strip button[data-armed=true]{color:#e3c598}
+:is([data-theme=signal],[data-theme=glass]) .dc-below-heading{display:none}
+
+/* Real temperature, protection and recent activity widgets in one quiet row. */
+:is([data-theme=signal],[data-theme=glass]) .dc-signal-lower{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr) minmax(0,1fr);gap:14px;margin-bottom:16px;align-items:stretch}
+:is([data-theme=signal],[data-theme=glass]) .dc-signal-lower>div{min-width:0;min-height:0}
+:is([data-theme=signal],[data-theme=glass]) .dc-signal-lower .dashboard-widget{height:100%;min-width:0;container:signal-card / inline-size}
+:is([data-theme=signal],[data-theme=glass]) .dc-signal-lower .panel{height:280px;min-height:280px;display:flex;flex-direction:column;background:#191919;border-color:#3c3c3c;border-radius:7px}
+:is([data-theme=signal],[data-theme=glass]) .dc-signal-lower .panel-heading{padding:13px 14px;min-height:45px;border-color:#3b3b3b;gap:9px;flex-shrink:0;flex-wrap:wrap}
+:is([data-theme=signal],[data-theme=glass]) .dc-signal-lower .panel-heading h2{font:550 13px var(--pw-heading);letter-spacing:-.2px;min-width:0;gap:7px}
+:is([data-theme=signal],[data-theme=glass]) .dc-signal-lower .panel-heading h2 svg{width:15px;height:15px;color:#c4c3bb}
+:is([data-theme=signal],[data-theme=glass]) .dc-signal-lower .panel-heading .badge{font-size:9px;padding:4px 6px;flex-shrink:0}
+:is([data-theme=signal],[data-theme=glass]) .dc-signal-lower .panel-heading>a{font-size:11px;margin-left:auto;white-space:nowrap}
+:is([data-theme=signal],[data-theme=glass]) .dc-signal-lower .panel-body{padding:14px;flex:1;min-height:0;overflow:auto;scrollbar-width:thin}
+:is([data-theme=signal],[data-theme=glass]) .dc-signal-lower .dashboard-temperatures>.panel-body{display:flex;align-items:center;gap:12px;height:auto}
+:is([data-theme=signal],[data-theme=glass]) .dc-signal-lower .temperature-chart-area{min-height:125px}
+:is([data-theme=signal],[data-theme=glass]) .dc-signal-lower #temperature-chart{min-height:125px}
+:is([data-theme=signal],[data-theme=glass]) .dc-signal-lower .temperature-legend{width:100px;gap:14px}
+:is([data-theme=signal],[data-theme=glass]) .dc-signal-lower .temperature-legend>div>span{font-size:11px;color:#bab9b0}
+:is([data-theme=signal],[data-theme=glass]) .dc-signal-lower .temperature-legend strong{font-size:17px}
+:is([data-theme=signal],[data-theme=glass]) .dc-signal-lower .temperature-legend small{font-size:10px;color:#aaa99f}
+:is([data-theme=signal],[data-theme=glass]) .dc-signal-lower .legend-dot.nozzle{background:var(--pw-accent)}
+:is([data-theme=signal],[data-theme=glass]) .dc-signal-lower .legend-dot.bed{background:#d6d0ad}
+:is([data-theme=signal],[data-theme=glass]) .dc-signal-lower #temperature-history-note{font-size:10px;color:#a09f95;margin-top:8px}
+:is([data-theme=signal],[data-theme=glass]) .dc-signal-lower .guard-panel .panel-body{display:block}
+:is([data-theme=signal],[data-theme=glass]) .dc-signal-lower #guard-description{font-size:12px;line-height:1.6;margin:0 0 10px}
+:is([data-theme=signal],[data-theme=glass]) .dc-signal-lower .rule-summary{font-size:11px;line-height:1.8;margin:0 0 10px;padding-left:10px;border-color:#9a9381}
+:is([data-theme=signal],[data-theme=glass]) .dc-signal-lower .guard-status{font-size:11px;line-height:1.6;margin-bottom:11px}
+:is([data-theme=signal],[data-theme=glass]) .dc-signal-lower #arm-button{font-size:11px;min-height:32px;padding:7px 10px}
+:is([data-theme=signal],[data-theme=glass]) .dc-signal-lower .fine-print{font-size:10px;line-height:1.6;margin:10px 0}
+:is([data-theme=signal],[data-theme=glass]) .dc-signal-lower .arming-readiness{font-size:11px;margin-top:10px}
+:is([data-theme=signal],[data-theme=glass]) .dc-signal-lower #recent-events{min-height:0;overflow:auto;scrollbar-width:thin;flex:1}
+:is([data-theme=signal],[data-theme=glass]) .dc-signal-lower .event-card{background:none;border:0;border-bottom:1px solid #373737;border-radius:0;padding:12px 14px;margin:0;min-width:0;gap:9px;flex-wrap:wrap}
+:is([data-theme=signal],[data-theme=glass]) .dc-signal-lower .event-content{min-width:0}
+:is([data-theme=signal],[data-theme=glass]) .dc-signal-lower .event-content h3{font-size:12px;line-height:1.5}
+:is([data-theme=signal],[data-theme=glass]) .dc-signal-lower .event-content p{font-size:11px;line-height:1.5;margin-top:4px;max-width:100%;overflow-wrap:anywhere}
+:is([data-theme=signal],[data-theme=glass]) .dc-signal-lower .event-card time{font-size:10px;color:#a8a79c;margin-left:auto}
+:is([data-theme=signal],[data-theme=glass]) .dc-signal-lower .event-icon{width:27px;height:27px;flex-shrink:0;background:#2d2921;border-color:#615238;color:#e1bd80}
+:is([data-theme=signal],[data-theme=glass]) .dc-signal-lower .event-icon svg{width:14px;height:14px}
+:is([data-theme=signal],[data-theme=glass]) .dc-signal-lower .event-thumb{width:38px;height:34px}
+:is([data-theme=signal],[data-theme=glass]) .dc-signal-lower .empty-small{padding:22px 15px;font-size:12px;color:#aaa99f}
+:is([data-theme=signal],[data-theme=glass]) .dc-signal-lower .live-chip{font-size:10px;padding:3px 5px;background:#2c2b25;border-color:#565245}
+
+/* Additional cards stay available without dominating the device workspace. */
+:is([data-theme=signal],[data-theme=glass]) #signal-additional-details{margin:18px 0 24px;border:1px solid #373737;border-radius:7px;background:#141414;overflow:hidden}
+:is([data-theme=signal],[data-theme=glass]) #signal-additional-details>summary{display:flex;align-items:center;gap:10px;padding:14px 16px;font:500 12px var(--pw-body);color:#c5c4ba;cursor:pointer;list-style:none}
+:is([data-theme=signal],[data-theme=glass]) #signal-additional-details>summary::-webkit-details-marker{display:none}
+:is([data-theme=signal],[data-theme=glass]) #signal-additional-details>summary:after{content:'+';margin-left:auto;font-size:18px;line-height:1;color:#a8a79d}
+:is([data-theme=signal],[data-theme=glass]) #signal-additional-details[open]>summary{border-bottom:1px solid #373737}
+:is([data-theme=signal],[data-theme=glass]) #signal-additional-details[open]>summary:after{content:'−'}
+:is([data-theme=signal],[data-theme=glass]) body.dc-signal-studio #signal-additional-details #dashboard-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;padding:15px;margin:0;align-items:stretch}
+:is([data-theme=signal],[data-theme=glass]) body.dc-signal-studio #signal-additional-details #dashboard-grid>.dashboard-widget{grid-column:auto!important;min-width:0}
+:is([data-theme=signal],[data-theme=glass]) body.dc-signal-studio #signal-additional-details #dashboard-grid>.dashboard-widget>.panel{height:300px!important;min-height:250px!important;background:#1b1b1b}
+:is([data-theme=signal],[data-theme=glass]) #dashboard-grid{--dashboard-gap:14px}
+:is([data-theme=signal],[data-theme=glass]) #dashboard-grid .panel-heading h2{font-size:13px}
+:is([data-theme=signal],[data-theme=glass]) #dashboard-grid>.dashboard-widget>.panel>.panel-heading{padding:13px 15px;min-height:45px}
+:is([data-theme=signal],[data-theme=glass]) #dashboard-grid>.dashboard-widget>.panel>.panel-body{padding:15px;font-size:12px}
+:is([data-theme=signal],[data-theme=glass]) body:not(.dc-signal-studio) #signal-additional-details{display:contents}
+:is([data-theme=signal],[data-theme=glass]) body:not(.dc-signal-studio) #signal-additional-details>summary{display:none}
+:is([data-theme=signal],[data-theme=glass]) .dashboard-editor{background:#232323;border-color:#79756a;backdrop-filter:none;border-radius:7px}
+:is([data-theme=signal],[data-theme=glass]) .dashboard-editor-options{border-color:#555249}
+:is([data-theme=signal],[data-theme=glass]) .dashboard-layout-dialog{background:#1c1c1c;border-color:#625d50;border-radius:8px}
+:is([data-theme=signal],[data-theme=glass]) .gemini-widget-toggle{background:#b66a21;border-color:#e6a156;color:#fff0da;box-shadow:0 4px 15px #0008}
+@keyframes dc-reel-feed{to{background-position:3px 0,0 0,0 0}}
+
+@media(min-width:1700px){
+ :is([data-theme=signal],[data-theme=glass]){--pw-sidebar:198px}
+ :is([data-theme=signal],[data-theme=glass]) main{padding:21px 25px 72px}
+ :is([data-theme=signal],[data-theme=glass]) .dc-print-home .active-print-heading h2{font-size:21px}
+ :is([data-theme=signal],[data-theme=glass]) .dc-print-home .job-controls>.button{font-size:12px;min-height:36px;padding:8px 12px}
+ :is([data-theme=signal],[data-theme=glass]) .dc-jog-disc{width:min(245px,100%)}
+ :is([data-theme=signal],[data-theme=glass]) .dc-cartridge-body,:is([data-theme=signal],[data-theme=glass]) .dc-external .dc-cartridge-body{height:85px;max-width:100px}
+ :is([data-theme=signal],[data-theme=glass]) .dc-reel{height:51px}
+ :is([data-theme=signal],[data-theme=glass]) .dc-cartridge,:is([data-theme=signal],[data-theme=glass]) .dc-external{min-height:150px}
+ :is([data-theme=signal],[data-theme=glass]) .dc-cartridge-weight{font-size:12px}
+ :is([data-theme=signal],[data-theme=glass]) .dc-signal-lower{gap:16px}
+}
+@media(max-width:1260px) and (min-width:901px){
+ :is([data-theme=signal],[data-theme=glass]){--pw-sidebar:74px}
+ :is([data-theme=signal],[data-theme=glass]) .sidebar .brand{justify-content:center;padding:0}
+ :is([data-theme=signal],[data-theme=glass]) .sidebar .brand>span,:is([data-theme=signal],[data-theme=glass]) .sidebar .nav-link>span,:is([data-theme=signal],[data-theme=glass]) .sidebar .navigation-label,:is([data-theme=signal],[data-theme=glass]) .sidebar .printer-selector,:is([data-theme=signal],[data-theme=glass]) .sidebar-bottom{display:none}
+ :is([data-theme=signal],[data-theme=glass]) .sidebar .nav-link{justify-content:center;padding:10px;min-height:41px}
+ :is([data-theme=signal],[data-theme=glass]) .sidebar .nav-link>svg{width:18px;height:18px}
+ :is([data-theme=signal],[data-theme=glass]) .sidebar .brand>img{width:28px}
+ :is([data-theme=signal],[data-theme=glass]) main{padding:16px 17px 68px}
+ :is([data-theme=signal],[data-theme=glass]) .topbar{padding:0 17px;gap:10px}
+ :is([data-theme=signal],[data-theme=glass]) .controller-printer-heading .breadcrumb,:is([data-theme=signal],[data-theme=glass]) .controller-connection-pills .dev-pill{display:none}
+ :is([data-theme=signal],[data-theme=glass]) .dc-print-home .active-print-heading h2{font-size:17px}
+ :is([data-theme=signal],[data-theme=glass]) .dc-print-home .active-print-content{padding:13px 12px;gap:8px 10px}
+ :is([data-theme=signal],[data-theme=glass]) .dc-print-home .job-controls>.button{font-size:11px;padding:6px 8px;min-height:32px}
+ :is([data-theme=signal],[data-theme=glass]) .dc-print-home .progress-number{flex-wrap:wrap;gap:4px}
+ :is([data-theme=signal],[data-theme=glass]) .dc-print-home .progress-number>span{font-size:10px}
+ :is([data-theme=signal],[data-theme=glass]) .dc-motion{padding:13px 8px}
+ :is([data-theme=signal],[data-theme=glass]) .dc-bed-controls>button{min-width:28px;font-size:11px;padding:6px 4px}
+ :is([data-theme=signal],[data-theme=glass]) .dc-bed-controls>small{display:none}
+ :is([data-theme=signal],[data-theme=glass]) .dc-section-label{font-size:10px}
+ :is([data-theme=signal],[data-theme=glass]) .dc-extruder-controls{padding:16px 6px}
+ :is([data-theme=signal],[data-theme=glass]) .dc-panel-head{padding:0 12px;gap:8px}
+ :is([data-theme=signal],[data-theme=glass]) .dc-controls .dc-panel-head>a{font-size:10px}
+ :is([data-theme=signal],[data-theme=glass]) .dc-status{max-width:110px}
+ :is([data-theme=signal],[data-theme=glass]) .dc-cartridges{gap:6px}
+ :is([data-theme=signal],[data-theme=glass]) .dc-cartridge,:is([data-theme=signal],[data-theme=glass]) .dc-external{padding:7px 3px}
+ :is([data-theme=signal],[data-theme=glass]) .dc-cartridge-top{gap:2px}
+ :is([data-theme=signal],[data-theme=glass]) .dc-cartridge-top i{font-size:9px}
+ :is([data-theme=signal],[data-theme=glass]) .dc-material-actions{padding:9px 10px;gap:6px}
+ :is([data-theme=signal],[data-theme=glass]) .dc-material-actions>.button{font-size:11px;padding:6px 8px}
+ :is([data-theme=signal],[data-theme=glass]) .dc-signal-lower{gap:12px;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr) minmax(0,1fr)}
+ :is([data-theme=signal],[data-theme=glass]) .dc-signal-lower .temperature-legend{width:83px}
+ :is([data-theme=signal],[data-theme=glass]) .dc-signal-lower .panel-heading{padding:12px}
+ :is([data-theme=signal],[data-theme=glass]) .dc-signal-lower .panel-body{padding:12px}
+}
+@media(max-width:1050px){
+ :is([data-theme=signal],[data-theme=glass]) #dashboard-health-slot{order:5;width:100%}
+ :is([data-theme=signal],[data-theme=glass]) #dashboard-health-slot .health-row{gap:16px}
+ :is([data-theme=signal],[data-theme=glass]) .topbar-right .pw-quickfind{display:none}
+ :is([data-theme=signal],[data-theme=glass]) .dc-signal-lower{grid-template-columns:repeat(2,minmax(0,1fr))}
+ :is([data-theme=signal],[data-theme=glass]) .dc-signal-temp{grid-column:1/-1}
+ :is([data-theme=signal],[data-theme=glass]) .dc-signal-temp .panel{height:245px;min-height:245px}
+ :is([data-theme=signal],[data-theme=glass]) .dc-signal-lower .temperature-legend{width:115px}
+ :is([data-theme=signal],[data-theme=glass]) body.dc-signal-studio #signal-additional-details #dashboard-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:900px){
+ :is([data-theme=signal],[data-theme=glass]) .dc-workspace{
+   grid-template-columns:minmax(0,1fr);
+   grid-template-areas:"print" "camera" "controls" "ams" "strip";
+   grid-template-rows:auto;
+ }
+ :is([data-theme=signal],[data-theme=glass]){--pw-sidebar:74px}
+ :is([data-theme=signal],[data-theme=glass]) .dc-camera-home .controller-camera-panel{min-height:0}
+ :is([data-theme=signal],[data-theme=glass]) .dc-print-home .active-print-heading h2{font-size:21px}
+ :is([data-theme=signal],[data-theme=glass]) .dc-jog-disc{width:min(240px,100%)}
+ :is([data-theme=signal],[data-theme=glass]) .dc-cartridge,:is([data-theme=signal],[data-theme=glass]) .dc-external{min-height:149px;padding:7px}
+ :is([data-theme=signal],[data-theme=glass]) .dc-cartridge-body,:is([data-theme=signal],[data-theme=glass]) .dc-external .dc-cartridge-body{height:83px;max-width:95px}
+ :is([data-theme=signal],[data-theme=glass]) .dc-reel{height:49px}
+ :is([data-theme=signal],[data-theme=glass]) .dc-material-actions>#dc-filament-settings{margin-right:auto}
+}
+@media(max-width:760px){
+ :is([data-theme=signal],[data-theme=glass]){--pw-sidebar:0px}
+ :is([data-theme=signal],[data-theme=glass]) .sidebar{padding:23px 17px 16px!important}
+ :is([data-theme=signal],[data-theme=glass]) .sidebar .brand strong{font-size:23px}
+ :is([data-theme=signal],[data-theme=glass]) .sidebar .brand small{font-size:9px}
+ :is([data-theme=signal],[data-theme=glass]) .sidebar .nav-link{font-size:13px;padding:11px 12px;gap:11px}
+ :is([data-theme=signal],[data-theme=glass]) .sidebar .printer-selector strong{font-size:12px}
+ :is([data-theme=signal],[data-theme=glass]) .topbar{height:57px;padding:0 14px;gap:9px}
+ :is([data-theme=signal],[data-theme=glass]) .topbar-right{gap:3px}
+ :is([data-theme=signal],[data-theme=glass]) .topbar-right .icon-button{width:28px}
+ :is([data-theme=signal],[data-theme=glass]) .controller-printer-heading strong{font-size:13px}
+ :is([data-theme=signal],[data-theme=glass]) .controller-printer-heading .breadcrumb,:is([data-theme=signal],[data-theme=glass]) .controller-connection-pills .dev-pill{display:none}
+ :is([data-theme=signal],[data-theme=glass]) .connection-pill{font-size:10px}
+ :is([data-theme=signal],[data-theme=glass]) main{padding:16px 14px 68px}
+ :is([data-theme=signal],[data-theme=glass]) #view-monitor .dashboard-heading>div:first-child{width:auto;margin-bottom:0}
+ :is([data-theme=signal],[data-theme=glass]) #view-monitor .dashboard-heading h1{font-size:20px}
+ :is([data-theme=signal],[data-theme=glass]) #view-monitor .dashboard-heading{gap:9px}
+ :is([data-theme=signal],[data-theme=glass]) #dashboard-health-slot .health{font-size:10px}
+ :is([data-theme=signal],[data-theme=glass]) .dc-signal-lower{gap:12px}
+}
+@media(max-width:500px){
+ :is([data-theme=signal],[data-theme=glass]) body.dc-signal-studio #view-monitor .dashboard-heading{
+   display:grid;
+   grid-template-columns:auto minmax(0,1fr) auto;
+   gap:8px;
+ }
+ :is([data-theme=signal],[data-theme=glass]) body.dc-signal-studio .dashboard-heading>div:first-child{grid-column:1/3}
+ :is([data-theme=signal],[data-theme=glass]) body.dc-signal-studio #dashboard-monitor-slot{grid-column:3;margin:0;justify-self:end}
+ :is([data-theme=signal],[data-theme=glass]) body.dc-signal-studio #dashboard-health-slot{grid-column:1/-1;margin:0}
+ :is([data-theme=signal],[data-theme=glass]) body.dc-signal-studio #dashboard-health-slot:has(#model-health.good){display:none}
+ :is([data-theme=signal],[data-theme=glass]) body.dc-signal-studio .signal-layout-choice{grid-column:1}
+ :is([data-theme=signal],[data-theme=glass]) body.dc-signal-studio .signal-layout-choice>span{display:none}
+ :is([data-theme=signal],[data-theme=glass]) body.dc-signal-studio .dashboard-customize{grid-column:2;justify-self:end;margin:0}
+ :is([data-theme=signal],[data-theme=glass]) body.dc-signal-studio .pw-new-print{grid-column:3}
+ :is([data-theme=signal],[data-theme=glass]) .controller-connection-pills #controller-connection{display:none}
+ :is([data-theme=signal],[data-theme=glass]) .topbar-right .icon-button{width:25px}
+ :is([data-theme=signal],[data-theme=glass]) .dc-workspace,:is([data-theme=signal],[data-theme=glass]) .dc-left-column,:is([data-theme=signal],[data-theme=glass]) .dc-right-column{gap:12px}
+ :is([data-theme=signal],[data-theme=glass]) .dc-panel-head{padding:10px 12px;gap:7px;min-height:45px}
+ :is([data-theme=signal],[data-theme=glass]) .dc-panel-head h2{font-size:13px}
+ :is([data-theme=signal],[data-theme=glass]) .dc-status{font-size:10px;max-width:140px}
+ :is([data-theme=signal],[data-theme=glass]) .dc-camera-home .panel-heading{padding:0 12px;gap:8px}
+ :is([data-theme=signal],[data-theme=glass]) .dc-camera-home .camera-resolution{font-size:10px}
+ :is([data-theme=signal],[data-theme=glass]) .dc-camera-home .panel-heading .badge{font-size:9px}
+ :is([data-theme=signal],[data-theme=glass]) .dc-camera-home .feed-footer{font-size:10px;padding:8px 11px}
+ :is([data-theme=signal],[data-theme=glass]) .dc-camera-home #frame-age{font-size:10px}
+ :is([data-theme=signal],[data-theme=glass]) .dc-print-home .active-print-content{padding:12px;gap:8px}
+ :is([data-theme=signal],[data-theme=glass]) .dc-print-home .active-print-heading{align-items:flex-start}
+ :is([data-theme=signal],[data-theme=glass]) .dc-print-home .active-print-heading h2{font-size:17px;-webkit-line-clamp:2}
+ :is([data-theme=signal],[data-theme=glass]) .dc-print-home .active-print-heading>.badge{font-size:9px;padding:3px 4px}
+ :is([data-theme=signal],[data-theme=glass]) .dc-print-home .print-meta-chips{gap:6px 9px}
+ :is([data-theme=signal],[data-theme=glass]) .dc-print-home .print-meta-chips>span{font-size:10px}
+ :is([data-theme=signal],[data-theme=glass]) .dc-print-home .progress-number{grid-column:1/-1;gap:8px}
+ :is([data-theme=signal],[data-theme=glass]) .dc-print-home .progress-number>strong{font-size:29px}
+ :is([data-theme=signal],[data-theme=glass]) .dc-print-home .progress-number>span{font-size:11px;max-width:140px}
+ :is([data-theme=signal],[data-theme=glass]) .dc-print-home .job-controls{grid-column:1/-1;grid-row:auto;flex-wrap:wrap;max-width:none;gap:6px}
+ :is([data-theme=signal],[data-theme=glass]) .dc-print-home .job-controls>.button{font-size:11px;padding:6px 9px;min-height:32px;flex:1}
+ :is([data-theme=signal],[data-theme=glass]) .dc-print-home .job-controls>.button svg{display:inline;width:12px;height:12px}
+ :is([data-theme=signal],[data-theme=glass]) .dc-print-home .job-controls>.print-more{display:inline-flex;flex:0 0 29px}
+ :is([data-theme=signal],[data-theme=glass]) .dc-print-home .progress-track,:is([data-theme=signal],[data-theme=glass]) .dc-print-home .print-layer-row{grid-column:1/-1}
+ :is([data-theme=signal],[data-theme=glass]) .dc-print-home .print-layer-row{font-size:10px}
+ :is([data-theme=signal],[data-theme=glass]) .dc-print-home .print-preview,:is([data-theme=signal],[data-theme=glass]) .dc-print-home .print-preview.has-model-viewer{padding:8px}
+ :is([data-theme=signal],[data-theme=glass]) .dc-print-home .model-preview-actions>button{font-size:10px;padding:4px}
+ :is([data-theme=signal],[data-theme=glass]) .dc-temperature small,:is([data-theme=signal],[data-theme=glass]) .dc-chamber small{font-size:10px}
+ :is([data-theme=signal],[data-theme=glass]) .dc-temperature em{font-size:10px}
+ :is([data-theme=signal],[data-theme=glass]) .dc-thermal-rail>button>svg,:is([data-theme=signal],[data-theme=glass]) .dc-chamber>svg{width:12px;height:12px}
+ :is([data-theme=signal],[data-theme=glass]) .dc-chamber strong{font-size:16px}
+ :is([data-theme=signal],[data-theme=glass]) .dc-chamber em{font-size:10px}
+ :is([data-theme=signal],[data-theme=glass]) .dc-motion{padding:13px 7px}
+ :is([data-theme=signal],[data-theme=glass]) .dc-jog-disc{width:min(190px,100%);margin:13px 0}
+ :is([data-theme=signal],[data-theme=glass]) .dc-jog>span{font-size:11px}
+ :is([data-theme=signal],[data-theme=glass]) .dc-home svg{width:19px;height:19px}
+ :is([data-theme=signal],[data-theme=glass]) .dc-home span{font-size:9px}
+ :is([data-theme=signal],[data-theme=glass]) .dc-axis-label{font-size:10px;justify-content:center;gap:5px}
+ :is([data-theme=signal],[data-theme=glass]) .dc-axis-label label{font-size:10px}
+ :is([data-theme=signal],[data-theme=glass]) .dc-axis-label select{width:59px;font-size:11px!important;padding:4px!important}
+ :is([data-theme=signal],[data-theme=glass]) .dc-bed-controls{gap:4px}
+ :is([data-theme=signal],[data-theme=glass]) .dc-bed-controls>span{width:100%;flex-direction:row;justify-content:center;font-size:10px}
+ :is([data-theme=signal],[data-theme=glass]) .dc-bed-controls>button{font-size:11px;padding:6px 3px;min-width:25px;flex:1}
+ :is([data-theme=signal],[data-theme=glass]) .dc-bed-controls>small{display:none}
+ :is([data-theme=signal],[data-theme=glass]) .dc-extruder-controls{padding:16px 5px}
+ :is([data-theme=signal],[data-theme=glass]) .dc-section-label{font-size:10px;writing-mode:vertical-rl;max-height:60px}
+ :is([data-theme=signal],[data-theme=glass]) .dc-extruder-controls>button{width:36px;min-height:37px;font-size:11px}
+ :is([data-theme=signal],[data-theme=glass]) .dc-extruder-drawing{min-height:70px;max-height:90px;width:41px}
+ :is([data-theme=signal],[data-theme=glass]) .dc-control-foot{font-size:10px;padding:9px 11px}
+ :is([data-theme=signal],[data-theme=glass]) .dc-material-meta{font-size:10px;padding:10px 12px}
+ :is([data-theme=signal],[data-theme=glass]) .dc-ams-diagram{padding:0 11px}
+ :is([data-theme=signal],[data-theme=glass]) .dc-cartridges{gap:5px}
+ :is([data-theme=signal],[data-theme=glass]) .dc-cartridge,:is([data-theme=signal],[data-theme=glass]) .dc-external{min-height:139px;padding:7px 2px}
+ :is([data-theme=signal],[data-theme=glass]) .dc-cartridge-top{font-size:11px;gap:2px;flex-wrap:wrap;min-height:25px}
+ :is([data-theme=signal],[data-theme=glass]) .dc-cartridge-top i{font-size:9px}
+ :is([data-theme=signal],[data-theme=glass]) .dc-cartridge-body,:is([data-theme=signal],[data-theme=glass]) .dc-external .dc-cartridge-body{height:72px}
+ :is([data-theme=signal],[data-theme=glass]) .dc-cartridge-body>b{font-size:11px}
+ :is([data-theme=signal],[data-theme=glass]) .dc-reel{height:39px;left:22%;right:22%}
+ :is([data-theme=signal],[data-theme=glass]) .dc-reel:before,:is([data-theme=signal],[data-theme=glass]) .dc-reel:after{width:5px}
+ :is([data-theme=signal],[data-theme=glass]) .dc-cartridge-weight{font-size:10px}
+ :is([data-theme=signal],[data-theme=glass]) .dc-cartridge-name{font-size:10px;max-width:100%;line-height:1.4}
+ :is([data-theme=signal],[data-theme=glass]) .dc-filament-paths{height:43px}
+ :is([data-theme=signal],[data-theme=glass]) .dc-diagram-foot{font-size:10px;flex-wrap:wrap;gap:4px}
+ :is([data-theme=signal],[data-theme=glass]) .dc-diagram-foot small{font-size:10px}
+ :is([data-theme=signal],[data-theme=glass]) .dc-material-actions{gap:6px;padding:10px}
+ :is([data-theme=signal],[data-theme=glass]) .dc-material-actions label{font-size:11px}
+ :is([data-theme=signal],[data-theme=glass]) .dc-material-actions select{width:62px;font-size:11px!important}
+ :is([data-theme=signal],[data-theme=glass]) .dc-material-actions>span{font-size:10px}
+ :is([data-theme=signal],[data-theme=glass]) .dc-material-actions>.button{font-size:11px;min-height:32px;padding:6px 9px}
+ :is([data-theme=signal],[data-theme=glass]) .dc-material-actions>#dc-filament-settings{margin-right:0}
+ :is([data-theme=signal],[data-theme=glass]) .dc-protection-strip{font-size:11px;gap:13px;padding:11px 12px}
+ :is([data-theme=signal],[data-theme=glass]) .dc-protection-strip>a,:is([data-theme=signal],[data-theme=glass]) .dc-protection-strip>button{font-size:11px}
+ :is([data-theme=signal],[data-theme=glass]) .dc-protection-strip>span{width:100%}
+ :is([data-theme=signal],[data-theme=glass]) .dc-signal-lower{grid-template-columns:1fr;gap:12px}
+ :is([data-theme=signal],[data-theme=glass]) .dc-signal-temp{grid-column:auto}
+ :is([data-theme=signal],[data-theme=glass]) .dc-signal-lower .panel{height:auto;min-height:245px;max-height:380px}
+ :is([data-theme=signal],[data-theme=glass]) .dc-signal-temp .panel{height:260px;min-height:260px}
+ :is([data-theme=signal],[data-theme=glass]) .dc-signal-lower .temperature-legend{width:90px}
+ :is([data-theme=signal],[data-theme=glass]) .dc-signal-lower .panel-heading{padding:13px 14px}
+ :is([data-theme=signal],[data-theme=glass]) .dc-signal-lower .panel-body{padding:14px}
+ :is([data-theme=signal],[data-theme=glass]) body.dc-signal-studio #signal-additional-details #dashboard-grid{grid-template-columns:1fr;padding:12px;gap:12px}
+}
+/* A short reveal follows the reading order. Live footage keeps its original colors. */
+@keyframes signal-panel-reveal{from{opacity:.65}to{opacity:1}}
+:is([data-theme=signal],[data-theme=glass]) #view-monitor:not([hidden]) .dc-camera-home,
+:is([data-theme=signal],[data-theme=glass]) #view-monitor:not([hidden]) .dc-print-home{animation:signal-panel-reveal .28s ease-out}
+:is([data-theme=signal],[data-theme=glass]) #view-monitor:not([hidden]) .dc-controls,
+:is([data-theme=signal],[data-theme=glass]) #view-monitor:not([hidden]) .dc-ams-panel{animation:signal-panel-reveal .36s ease-out .05s backwards}
+:is([data-theme=signal],[data-theme=glass]) .dc-workspace[data-live-frame=true] .camera-stage:not(:fullscreen,.camera-expanded){
+  box-shadow:inset 0 0 0 1px #edb37515;
+}
+@media(prefers-reduced-motion:reduce){
+ :is([data-theme=signal],[data-theme=glass]) *,:is([data-theme=signal],[data-theme=glass]) *::before,:is([data-theme=signal],[data-theme=glass]) *::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+
+:is([data-theme=signal],[data-theme=glass]) #signal-additional-details[hidden],
+:is([data-theme=signal],[data-theme=glass]) .signal-layout-choice[hidden]{display:none!important}
+:is([data-theme=signal],[data-theme=glass]) #signal-additional-details>summary>span{font-size:11px;font-weight:400;color:var(--pw-muted)}
+@media(max-width:600px){:is([data-theme=signal],[data-theme=glass]) #signal-additional-details>summary>span{display:none}}

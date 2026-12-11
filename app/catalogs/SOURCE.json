@@ -1,0 +1,13 @@
+{
+  "provider": "Bambu Lab",
+  "catalog_version": "202611052151",
+  "downloaded": "2026-11-08",
+  "source": "https://e.bambulab.com/query.php?lang=en&d=01P",
+  "source_sha256": "6a1b4a2c577a78e38f1a6321db04f36711b229aec1d7a9cae5033411a448e56e",
+  "reference_sources": [
+    "https://github.com/bambulab/BambuStudio/blob/master/src/slic3r/GUI/HMS.cpp",
+    "https://github.com/bambulab/BambuStudio/blob/master/src/slic3r/GUI/DeviceCore/DevHMS.cpp",
+    "https://github.com/bambulab/BambuStudio/blob/master/src/slic3r/GUI/DeviceCore/DevHMS.h"
+  ],
+  "contents": "Official English P1-family error/HMS descriptions. No user configuration or identifiers. Codes not in this snapshot are displayed as unknown with the official lookup link."
+}

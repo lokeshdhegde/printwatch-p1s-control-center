@@ -1,0 +1,120 @@
+.cancel-recovery-workspace {
+  display:grid;
+  grid-template-columns:minmax(0, 1fr) minmax(0, 1.15fr);
+  align-items:start;
+  gap:16px;
+}
+.cancel-recovery-workspace[hidden],
+.cancel-recovery-workspace [hidden] {
+  display:none !important;
+}
+.cancel-recovery-preview {
+  grid-column:1 / -1;
+}
+.cancel-recovery-body {
+  padding:16px 20px;
+}
+.cancel-recovery-body select,
+.cancel-recovery-body input[type=number] {
+  width:100%;
+}
+.cancel-recovery-facts {
+  display:grid;
+  grid-template-columns:repeat(auto-fit, minmax(128px, 1fr));
+  gap:12px;
+  margin:0 0 16px;
+}
+.cancel-recovery-facts div {
+  min-width:0;
+}
+.cancel-recovery-facts dt,
+.cancel-recovery-frame figcaption {
+  font-size:11px;
+  color:var(--pw-muted, #aaa);
+}
+.cancel-recovery-facts dd {
+  margin:5px 0 0;
+  font-size:13px;
+  font-weight:550;
+  color:var(--pw-text, #eee);
+  overflow-wrap:anywhere;
+}
+.cancel-recovery-frame {
+  margin:0 0 16px;
+}
+.cancel-recovery-frame img {
+  display:block;
+  width:100%;
+  max-height:340px;
+  object-fit:contain;
+  border:1px solid var(--pw-border, #373737);
+  border-radius:6px;
+  background:#0c0c0c;
+}
+.cancel-recovery-frame figcaption {
+  margin-top:6px;
+}
+.cancel-recovery-body fieldset {
+  min-inline-size:0;
+  margin:0;
+  border:0;
+  padding:0;
+}
+.cancel-recovery-body .field {
+  margin-bottom:12px;
+}
+.cancel-recovery-body .check-row {
+  margin:12px 0;
+  line-height:1.5;
+}
+.cancel-recovery-body p {
+  line-height:1.55;
+}
+.cancel-recovery-body .field-help {
+  margin:8px 0 12px;
+}
+#cancel-recovery-layer {
+  max-width:13rem;
+}
+#cancel-recovery-startup {
+  margin:12px 0;
+  border:1px solid var(--pw-border, #373737);
+  border-radius:6px;
+}
+#cancel-recovery-startup summary {
+  padding:12px;
+  cursor:pointer;
+  font-size:13px;
+}
+#cancel-recovery-startup-code {
+  overflow:auto;
+  max-height:20rem;
+  margin:0;
+  padding:12px;
+  border-top:1px solid var(--pw-border, #373737);
+  background:var(--pw-surface-1, #121212);
+  color:var(--pw-secondary, #ddd);
+  font:11px/1.6 var(--pw-mono, monospace);
+}
+.cancel-recovery-actions {
+  display:flex;
+  flex-wrap:wrap;
+  gap:8px;
+  align-items:center;
+}
+@media (max-width:760px) {
+  .cancel-recovery-workspace {
+    grid-template-columns:1fr;
+  }
+  .cancel-recovery-body {
+    padding:14px 16px;
+  }
+}
+.cancel-recovery-review-list {
+  margin:12px 0 16px;
+  padding-inline-start:20px;
+  line-height:1.55;
+}
+.cancel-recovery-review-list li + li {
+  margin-top:6px;
+}

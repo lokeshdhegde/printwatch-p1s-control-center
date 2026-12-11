@@ -1,0 +1,80 @@
+{
+  "baseline": {
+    "engine": "yolo",
+    "tiled": false,
+    "obico_confidence": 0.4,
+    "require_agreement": true,
+    "first_layer_guard": true,
+    "stage": "unknown",
+    "confidence": 0.55,
+    "pause_confidence": 0.75,
+    "consecutive_frames": 3,
+    "minimum_seconds": 5,
+    "interval_seconds": 2,
+    "warmup_seconds": 15,
+    "pause_classes": [
+      "spaghetti"
+    ],
+    "image_size": 640,
+    "device": "cpu",
+    "roi": null
+  },
+  "enhanced": {
+    "engine": "ensemble",
+    "tiled": true,
+    "obico_confidence": 0.4,
+    "require_agreement": true,
+    "first_layer_guard": true,
+    "stage": "unknown",
+    "confidence": 0.55,
+    "pause_confidence": 0.75,
+    "consecutive_frames": 3,
+    "minimum_seconds": 5,
+    "interval_seconds": 2,
+    "warmup_seconds": 15,
+    "pause_classes": [
+      "spaghetti"
+    ],
+    "image_size": 640,
+    "device": "cpu",
+    "roi": null
+  },
+  "limits": [
+    "Small diagnostic comparison, not a deployment accuracy estimate.",
+    "Public model training overlap with this internet dataset is unknown.",
+    "Binary image labels do not supply defect boxes or first-layer labels.",
+    "Video has no human-labelled failure onset; sustained alerts need inspection."
+  ],
+  "dataset": {
+    "source": "bshaurya/3d-printing-success-failure-dataset-finetuned, version 1",
+    "split": "test",
+    "n": 35,
+    "baseline": {
+      "tp": 9,
+      "fp": 0,
+      "tn": 15,
+      "fn": 11,
+      "precision": 1.0,
+      "recall": 0.45
+    },
+    "enhanced": {
+      "tp": 19,
+      "fp": 1,
+      "tn": 14,
+      "fn": 1,
+      "precision": 0.95,
+      "recall": 0.95
+    }
+  },
+  "clip": {
+    "name": "input-m2-review.mp4",
+    "source_is_annotated_review": true,
+    "frames": 34,
+    "baseline_positive_frames": 0,
+    "enhanced_possible_failure_frames": 4,
+    "sustained_alert_frames": 1,
+    "first_sustained_seconds": 6.6,
+    "median_inference_ms": 474.0
+  },
+  "detector_version": "ensemble-2"
+}

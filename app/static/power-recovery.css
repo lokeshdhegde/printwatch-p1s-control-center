@@ -1,0 +1,11 @@
+.power-recovery-panel .panel-body,.power-recovery-dashboard .panel-body{display:grid;gap:14px}
+.power-recovery-panel .panel-body p,.power-recovery-dashboard .panel-body p{margin:0;color:var(--muted,#a0a9a1);line-height:1.6}
+.power-recovery-panel .check-row{align-items:flex-start}
+.power-recovery-panel input[role=switch]{accent-color:#f78b6d;width:20px;height:20px;margin-top:3px;flex-shrink:0}
+.power-recovery-panel details{border-top:1px solid rgba(180,150,220,.12);padding-top:14px}
+.power-recovery-panel summary{cursor:pointer;color:var(--muted,#a0a9a1);margin-bottom:12px}
+.power-recovery-dashboard .field-help{overflow-wrap:anywhere}
+.power-recovery-retry-fields{margin-top:12px}
+.power-recovery-retry-status{font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+
+.lighting-panel{margin:0 0 24px}

@@ -1,0 +1,11 @@
+.skip-objects-open{margin:8px 0 0;text-align:left}
+.skip-objects-dialog{width:min(680px,calc(100vw - 32px))}
+.skip-objects-content{display:flex;align-items:flex-start;flex-wrap:wrap;gap:12px;margin:12px 0}
+.skip-objects-map{width:min(300px,100%);position:relative;border:1px solid var(--line);border-radius:8px;background:var(--bg);overflow:hidden}
+.skip-objects-map img{width:100%;height:auto;display:block}
+.skip-objects-map button{position:absolute;transform:translate(-50%,-50%);border:1px solid var(--line);border-radius:999px;background:var(--panel);color:var(--text);padding:2px 5px;font-size:11px}
+.skip-objects-map button[aria-pressed=true]{background:var(--mint);color:var(--mint-dark)}
+.skip-objects-list{flex:1;min-width:min(210px,100%);display:grid;gap:5px;max-height:min(290px,34vh);overflow:auto}
+.skip-objects-list label{display:flex;align-items:center;gap:8px;padding:6px;border:1px solid var(--line);border-radius:6px;overflow-wrap:anywhere}
+.skip-objects-list input{flex:none}
+.skip-objects-map[hidden],.skip-objects-open[hidden]{display:none}
