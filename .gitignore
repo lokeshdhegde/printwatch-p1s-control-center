@@ -1,0 +1,26 @@
+.venv/
+.python/
+.uv-cache/
+data/
+models/*
+!models/.gitkeep
+__pycache__/
+.pytest_cache/
+.DS_Store
+*.log
+
+# Device-local Wi-Fi and lamp credentials
+firmware/status_lamp/secrets.h
+
+# Local design studies and showcase screenshots
+design-concepts/
+app/static/design-studies/
+/controller-dashboard-preview.jpg
+/printer-black-preview.jpg
+/settings-update.jpg
+/studio-workspace-preview.jpg
+docs/bambu-cloud-login.jpg
+docs/ensemble-video-preview.png
+docs/learning-preview.png
+docs/printwatch-preview.jpg
+docs/video-lab-preview.jpg
