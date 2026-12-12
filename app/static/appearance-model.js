@@ -6,11 +6,6 @@
     {id:'signal',name:'Carbon Signal',description:'Matte black · amber · Studio device workspace'},
     {id:'glass',name:'Liquid Glass',description:'Smoked glass · cool silver · Studio device workspace'},
     {id:'ink',name:'Ink',description:'True black · brushed silver'},
-    {id:'carbon',name:'Carbon',description:'Warm charcoal · clay'},
-    {id:'graphite',name:'Graphite',description:'Soft grey · chalk'},
-    {id:'slate',name:'Slate',description:'Cool charcoal · ice blue'},
-    {id:'olive',name:'Olive',description:'Earth grey · muted green'},
-    {id:'console',name:'Device Console',description:'Black · amber · camera, motion & AMS layout'}
   ];
   const fonts=[
     {id:'studio',name:'Studio',description:'Manrope / IBM Plex Sans'},

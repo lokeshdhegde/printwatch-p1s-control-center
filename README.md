@@ -1,13 +1,26 @@
 # Printwatch Local
 
-A local print failure monitor for Bambu Lab **P1S / P1P**, built around the requested [Hugging Face checkpoint](https://huggingface.co/ApatheticWithoutTheA/3D-Print-Failure-Detector). Test a photo immediately, watch a camera feed, and optionally pause a print after sustained failure detections. No subscription or cloud inference service is required.
+Monitor a **Bambu Lab P1S or P1P** from your own computer. Watch the camera, track print progress and check AMS slots in one dashboard. Test photos and videos or enable automatic pauses after sustained failure detections. Detection runs locally using the [3D Print Failure Detector](https://huggingface.co/ApatheticWithoutTheA/3D-Print-Failure-Detector) and Obico models.
+
+![Carbon Signal dashboard showing a P1S camera frame, progress, temperatures and four AMS spools](docs/screenshots/signal.jpg)
+
+Choose **Carbon Signal** (default), **Liquid Glass** or **Ink** in **Appearance**. The screenshots use a saved camera frame and sample printer readings.
+
+| Liquid Glass | Ink |
+| --- | --- |
+| [![Liquid Glass dashboard](docs/screenshots/glass.jpg)](docs/screenshots/glass.jpg) | [![Ink dashboard](docs/screenshots/ink.jpg)](docs/screenshots/ink.jpg) |
+
+<details>
+<summary>See AMS and filament details</summary>
+
+![AMS slots showing materials, remaining weights, temperature and humidity](docs/screenshots/ams.jpg)
+
+</details>
 
 ## Start on this Mac
 
-**Current build:** [open Video lab](http://127.0.0.1:8765/#videos) on port 8765. It includes Bambu Cloud sign-in and the improved ensemble detector. Older preview ports are no longer the current build. For an additional instance, set `PRINTWATCH_PORT` to a free local port.
-
 ```bash
-cd p1s-control-center
+cd printwatch-p1s-control-center
 ./setup.sh
 ./run.sh
 ```
@@ -218,14 +231,14 @@ Choose **Customize** at the top of the dashboard. Drag a card by its handle, res
 
 ### Printwatch control room theme
 
-The topbar **Appearance** button offers six palettes: **Ink** (true black and silver, the default), **Carbon** (warm charcoal and clay), **Graphite** (grey and chalk), **Slate** (cool charcoal and ice blue), **Olive** (earth grey and muted green), and **Device Console** (black and amber with a dedicated device layout). Four independent type pairings are available: **Studio** (Manrope headings, IBM Plex Sans text; the default), **Technical** (IBM Plex Sans), **Geometric** (Space Grotesk headings, IBM Plex Sans text) and **Native** (system fonts). Fonts and licenses are bundled locally, with no external font service. Theme and type choices apply immediately, persist in this browser and sync between open tabs. A reset restores display preferences only. If browser storage is unavailable, the picker reports that its choices could not be saved.
+Use **Appearance** to choose Carbon Signal, Liquid Glass or Ink. Four independent type pairings are available: **Studio** (Manrope headings, IBM Plex Sans text; the default), **Technical** (IBM Plex Sans), **Geometric** (Space Grotesk headings, IBM Plex Sans text) and **Native** (system fonts). Fonts and licenses are bundled locally, with no external font service. Theme and type choices apply immediately, persist in this browser and sync between open tabs. A reset restores display preferences only. If browser storage is unavailable, the picker reports that its choices could not be saved.
 
 The standard dashboard gives the actual print/model a full-width first row; existing custom card arrangements remain intact. All printer data, monitoring, confirmation flows and saved connections use the same backend and handlers. No sample geometry or simulated telemetry is inserted into the working app.
 
 Use **⌘K / Ctrl+K** for quick navigation to any page or common control section. Exact page-name matches rank first. Appearance also offers compact navigation and reduced motion, stored in this browser. Smaller screens use a navigation drawer with every page and the notification bell available. The real model preview includes optional wireframe and reset controls when mesh geometry is present; slicer-image previews keep their existing behavior.
 
-### Device Console layout
+### Studio layout
 
-Choose **Appearance → Device Console**, or open `http://127.0.0.1:8765/?theme=console#monitor`. The camera and a compact current-file preview sit on the left; the thermal rail, circular XY control, bed/extruder controls and AMS diagram sit on the right. Prepare/Preview/Device/Queue/Calibration links lead to the existing workflows. Temperatures, speed and cooling have compact dialogs. All actions delegate to the original control buttons and their existing validations; changing the theme or selecting a filament slot sends no printer command. Axis/home movement remains locked during a print, and extrusion still requires an idle printer and a sufficiently hot nozzle.
+In Carbon Signal or Liquid Glass, choose **Studio** under **Arrangement** to see the camera, print controls and AMS diagram together. Choose **Custom** to return to your saved card layout.
 
-The AMS diagram uses reported slots, material colours, humidity and remaining estimates. Flow animation follows fresh reported feeding/loading/unloading state; unloading reverses the flow. Stale or idle reports stop the animation, and reduced-motion preferences are respected. Unknown quantities remain unavailable. The original camera/model widgets are reused rather than starting a second stream or renderer. Extra telemetry/protection cards remain below the console. Switching to another theme restores the saved dashboard arrangement; editing its layout temporarily returns the widgets to the regular editor. This is a static frontend change and needs no backend restart.
+The AMS diagram uses reported slots, material colours, humidity and remaining estimates. Flow animation follows fresh reported feeding/loading/unloading state; unloading reverses the flow. Stale or idle reports stop the animation, and reduced-motion preferences are respected. Unknown quantities remain unavailable. The original camera/model widgets are reused rather than starting a second stream or renderer.

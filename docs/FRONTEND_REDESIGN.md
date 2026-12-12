@@ -39,7 +39,7 @@ Always auto-arm defaults on, retains all freshness/layer/control/warm-up guards,
 
 ## Carbon Signal — selected concept 1
 
-Carbon Signal adds the selected matte black / amber device workspace as its own theme. The existing Device Console and other palettes stay available. The selected design is activated once when this release is first opened; later appearance choices are respected. Font, motion/navigation preferences and saved dashboard layouts remain intact.
+Carbon Signal adds the selected matte black / amber device workspace as its own theme. Appearance offers Carbon Signal, Liquid Glass and Ink. Retired palettes fall back to Carbon Signal. The selected design is activated once when this release is first opened; later appearance choices are respected. Font, motion/navigation preferences and saved dashboard layouts remain intact.
 
 The Studio-style workspace reuses the real camera, print preview and control handlers. It does not start a second camera feed or create a second printer connection. Live AMS animations use reported activity and stop when telemetry is stale. Unknown remaining amounts, chamber sensors and device preferences stay unknown.
 

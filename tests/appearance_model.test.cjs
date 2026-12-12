@@ -16,9 +16,17 @@ test('unknown values and private settings cannot enter the display store',()=>{
 });
 test('saved choices roundtrip and corrupt or unavailable storage fails gracefully',()=>{
   let stored='';const storage={setItem:(key,value)=>{stored=value;},getItem:()=>stored};
-  const choice={theme:'slate',font:'technical',compactNav:true,reduceMotion:true};
+  const choice={theme:'glass',font:'technical',compactNav:true,reduceMotion:true};
   assert.equal(A.write(storage,choice),true);assert.deepEqual(A.read(storage),choice);
   storage.getItem=()=>'{bad json';assert.deepEqual(A.read(storage,true),A.defaults(true));
   const blocked={getItem:()=>{throw new Error('blocked');},setItem:()=>{throw new Error('blocked');}};
   assert.deepEqual(A.read(blocked),A.defaults());assert.equal(A.write(blocked,choice),false);
+});
+
+test('only the first three palettes remain and saved layouts keep display options',()=>{
+  assert.deepEqual(A.themes.map(t=>t.id),['signal','glass','ink']);
+  for(const theme of ['carbon','graphite','slate','olive','console']){
+    assert.deepEqual(A.normalize({theme,font:'technical',compactNav:true,reduceMotion:true}),
+      {theme:'signal',font:'technical',compactNav:true,reduceMotion:true});
+  }
 });
